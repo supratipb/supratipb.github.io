@@ -421,3 +421,70 @@ button { font: inherit; cursor: pointer; }
 .voice-meta { display: block; margin-top: 4px; font-size: .82rem; color: var(--muted); }
 .prose-more { margin-top: 10px; }
 @media (max-width: 900px) { .glance-grid { grid-template-columns: repeat(2, 1fr); } .glance-item { padding: 22px 16px; } .glance-item:nth-child(odd) { border-left: 0; padding-left: 0; } .glance-item:nth-child(n+3) { border-top: 1px solid var(--line); } }
+
+/* ===== Compact density pass (smaller spacing, tighter type) ===== */
+.section { padding-block: 44px; }
+.section-head { margin-bottom: 20px; }
+.section-title { font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
+.section-intro { margin-top: 6px; font-size: .95rem; }
+.eyebrow { margin-bottom: 6px; font-size: .7rem; }
+.card { padding: 16px; }
+.card-grid { gap: 16px; }
+.card-title { font-size: 1.02rem; }
+.hero-inner { padding-block: 40px 28px; gap: 40px; }
+.hero-name { font-size: clamp(2.1rem, 4.6vw, 3.2rem); margin-bottom: 12px; }
+.hero-tagline { font-size: 1rem; line-height: 1.55; }
+.hero-actions { margin-top: 20px; }
+.hero-photo { width: 190px; border-radius: 18px; }
+.focus-list { margin-top: 14px; gap: 6px; }
+.focus-list li { font-size: .78rem; padding: 4px 10px; }
+.glance-item { padding: 18px 20px; }
+.glance-value { font-size: clamp(1.8rem, 3.2vw, 2.3rem); }
+.glance-label { margin: 6px 0 2px; font-size: .9rem; }
+.glance-text { font-size: .8rem; line-height: 1.4; }
+.pillar-grid { gap: 14px; }
+.pillar { padding: 16px 16px 14px; }
+.pillar-title { margin: 2px 0 6px; font-size: 1.08rem; }
+.pillar-text { margin-bottom: 10px; font-size: .9rem; line-height: 1.5; }
+.pillar-tags li { font-size: .7rem; padding: 2px 8px; }
+.profile-grid { gap: 28px; }
+.prose p { font-size: .98rem; margin-bottom: 10px; line-height: 1.55; }
+.detail-card { padding: 4px 16px; }
+.detail-row { padding: 10px 0; gap: 12px; }
+.detail-icon { width: 30px; height: 30px; border-radius: 8px; }
+.skill-grid { gap: 14px; }
+.skill-card .card-title { margin-bottom: 10px; }
+.chip { font-size: .78rem; padding: 3px 9px; }
+.chip-list { gap: 6px; }
+.tl-item { padding-bottom: 14px; }
+.bullets { gap: 5px; }
+.bullets li { font-size: .92rem; line-height: 1.45; }
+.tl-company { font-size: 1.05rem; }
+.voice-grid { gap: 28px; }
+.voice-title { font-size: 1.15rem; padding-bottom: 8px; }
+.voice-list li { padding: 11px 0; }
+.voice-link { font-size: .95rem; }
+.ai-grid, .cert-grid { gap: 14px; }
+.cert-card { padding: 14px; gap: 16px; }
+.ai-tile .cert-art { padding: 20px 12px 12px; }
+.ai-tile .cert-badge-wrap, .ai-tile .cert-badge { height: 92px; }
+.ai-tile .cert-body { padding: 12px 14px 14px; }
+.accolades li { padding: 9px 0; gap: 14px; }
+.accolades .muted { font-size: .85rem; }
+.two-up { gap: 20px; }
+.post-row { padding: 18px 0; }
+.post-row.has-img { grid-template-columns: 1fr 150px; gap: 20px; }
+.post-title { font-size: clamp(1.1rem, 2vw, 1.35rem); }
+.post-summary { margin-bottom: 8px; font-size: .96rem; }
+.pub-block { margin-bottom: 34px; }
+.pub-intro .logo-box { width: 84px; height: 84px; }
+.page-hero-inner { padding-block: 34px 28px; }
+.cert-group { margin-bottom: 30px; }
+.group-title { margin-bottom: 12px; font-size: 1.25rem; }
+.filters { margin-bottom: 24px; }
+@media (max-width: 900px) {
+  .section { padding-block: 34px; }
+  .hero-inner { padding-block: 30px 20px; gap: 20px; }
+  .hero-photo { width: 104px; }
+  .glance-item { padding: 14px 12px; }
+}
