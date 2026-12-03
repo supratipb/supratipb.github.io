@@ -18,7 +18,7 @@ export function aiSection({ certifications, speaking, projects, blog, site }) {
   rows.sort((a, b) => sortKey(b.date) - sortKey(a.date));
   const max = site?.options?.homeAiItems ?? 8;
   return section(
-    { id: 'ai', eyebrow: 'Artificial intelligence', title: 'AI & Generative AI', intro: 'Credentials, talks and writing on applied AI, generative AI and agentic engineering.', action: { label: 'All certifications', href: 'cert.html' }, tone: 'tinted' },
+    { id: 'ai', eyebrow: 'Artificial intelligence', title: 'AI & Generative AI', intro: 'AI & Generative AI credentials', action: { label: 'All certifications', href: 'cert.html' }, tone: 'tinted' },
     h(
       'ul',
       { class: 'ai-list' },
