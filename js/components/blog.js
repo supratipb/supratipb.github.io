@@ -1,4 +1,4 @@
-import { h, link } from '../core/dom.js';
+import { h, link, img } from '../core/dom.js';
 import { icon } from '../core/icons.js';
 import { format, sortKey } from '../core/dates.js';
 import { section, logoBox, empty } from './common.js';
@@ -20,11 +20,14 @@ function postCard(p) {
   const [source, topic] = String(p.category || '').split(' · ');
   return h(
     'article',
-    { class: 'post-row' },
+    { class: `post-row${p.image ? ' has-img' : ''}` },
+    h('div', { class: 'post-body' },
     h('p', { class: 'post-meta' }, source ? h('span', { class: 'post-source', text: source }) : null, p.date ? h('time', { text: format(p.date, true) }) : null),
     h('h3', { class: 'post-title' }, link(p.title, p.url)),
     p.summary ? h('p', { class: 'post-summary', text: p.summary }) : null,
     topic ? h('p', { class: 'post-foot' }, h('span', { class: 'post-tag', text: topic })) : null
+    ),
+    p.image ? link(img(p.image, '', { class: 'post-img' }), p.url, { class: 'post-thumb', 'aria-hidden': 'true', tabindex: '-1' }) : null
   );
 }
 

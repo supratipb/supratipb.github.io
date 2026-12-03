@@ -26,70 +26,80 @@
       "url": "https://supratip-banerjee.medium.com/building-a-production-ready-agentic-ai-system-on-aws-langgraph-crewai-bedrock-sagemaker-and-70547d9ae51a",
       "date": "2025-12-31",
       "category": "Medium · Agentic AI",
-      "summary": "Using LangGraph, CrewAI, Bedrock and SageMaker to move agentic AI from demos to production."
+      "summary": "Using LangGraph, CrewAI, Bedrock and SageMaker to move agentic AI from demos to production.",
+      "image": "assets/blog/agentic-ai-aws.png"
     },
     {
       "title": "Unified Observability Through Open Standards and Distributed Tracing",
       "url": "https://supratip-banerjee.medium.com/unified-observability-through-open-standards-and-distributed-tracing-bbf1dfd8c024",
       "date": "2025-11-23",
       "category": "Medium · Observability",
-      "summary": "One consistent view across the parts of a distributed system, built on open standards."
+      "summary": "One consistent view across the parts of a distributed system, built on open standards.",
+      "image": "assets/blog/unified-observability.png"
     },
     {
       "title": "Exploring eBPF for Enhanced Performance and Security",
       "url": "https://supratip-banerjee.medium.com/exploring-ebpf-for-enhanced-performance-and-security-937a88e4ab95",
       "date": "2025-07-03",
       "category": "Medium · Observability",
-      "summary": "How eBPF runs small programs in the kernel to improve performance monitoring and security."
+      "summary": "How eBPF runs small programs in the kernel to improve performance monitoring and security.",
+      "image": "assets/blog/ebpf.png"
     },
     {
       "title": "OpenTelemetry Metric Types for Enhanced Observability",
       "url": "https://supratip-banerjee.medium.com/opentelemetry-metric-types-for-enhanced-observability-8342095fa0a4",
       "date": "2024-11-07",
       "category": "Medium · Observability",
-      "summary": "A guide to the OpenTelemetry metric types and when to use each."
+      "summary": "A guide to the OpenTelemetry metric types and when to use each.",
+      "image": "assets/blog/otel-metrics.png"
     },
     {
       "title": "Observability as Code: Automating Insights for a Seamless DevOps Experience",
       "url": "https://supratip-banerjee.medium.com/observability-as-code-automating-insights-for-a-seamless-devops-experience-844b78c4a67e",
       "date": "2024-10-12",
       "category": "Medium · DevOps",
-      "summary": "Automating the setup and management of observability as part of modern DevOps."
+      "summary": "Automating the setup and management of observability as part of modern DevOps.",
+      "image": "assets/blog/observability-as-code.png"
     },
     {
       "title": "Single Sign-On (SSO) using AWS Cognito and Azure AD",
       "url": "https://dev.to/aws-builders/single-sign-on-sso-using-aws-cognito-and-azure-ad-2i68",
       "date": "2022-07-23",
       "category": "Dev.to · AWS",
-      "summary": "Setting up SSO between AWS Cognito and Azure AD."
+      "summary": "Setting up SSO between AWS Cognito and Azure AD.",
+      "image": "assets/blog/sso-cognito-azure.jpg"
     },
     {
       "title": "Amazon S3 Deep Dive (part 1 – storage fundamentals)",
       "url": "https://dev.to/aws-builders/amazon-s3-deep-dive-part-1-storage-fundamentals-1f54",
       "date": "2021-07-18",
       "category": "Dev.to · AWS",
-      "summary": "Storage fundamentals behind Amazon S3."
+      "summary": "Storage fundamentals behind Amazon S3.",
+      "image": "assets/blog/s3-part1.jpg"
     },
     {
       "title": "Amazon S3 Deep Dive (part 2 – buckets)",
       "url": "https://dev.to/aws-builders/amazon-s3-deep-dive-part-2-buckets-aod",
       "date": "2021-07-18",
       "category": "Dev.to · AWS",
-      "summary": "A closer look at S3 buckets."
+      "summary": "A closer look at S3 buckets.",
+      "image": "assets/blog/s3-part2.png"
     },
     {
       "title": "Create your first S3 bucket using AWS CDK",
       "url": "https://dev.to/aws-builders/create-your-first-s3-bucket-using-aws-cdk-cj7",
       "date": "2021-05-28",
       "category": "Dev.to · AWS",
-      "summary": "A first AWS CDK project that creates an S3 bucket."
+      "summary": "A first AWS CDK project that creates an S3 bucket.",
+      "image": "assets/blog/cdk-s3.jpg"
     },
     {
       "title": "What is Infrastructure as Code? When to use Terraform, CDK, CloudFormation?",
       "url": "https://dev.to/aws-builders/what-is-infrastructure-as-code-how-is-terraform-cdk-ansible-different-2fbe",
       "date": "2021-05-23",
       "category": "Dev.to · AWS",
-      "summary": "Infrastructure as Code explained, and how Terraform, CDK and CloudFormation differ."
+      "summary": "Infrastructure as Code explained, and how Terraform, CDK and CloudFormation differ.",
+      "image": "assets/blog/iac.jpg"
     }
   ]
 }
