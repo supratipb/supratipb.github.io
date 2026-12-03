@@ -8,10 +8,10 @@ function sinceLine(c) {
   return c.active === false && c.until ? `${format(c.since)} – ${format(c.until)}` : `Since ${format(c.since, true)}`;
 }
 
-export function commCard(c) {
+export function commCard(c, compact = false) {
   return h(
     'article',
-    { class: 'card comm-card' },
+    { class: compact ? 'card comm-card comm-compact' : 'card comm-card' },
     h(
       'div',
       { class: 'comm-head' },
@@ -37,6 +37,6 @@ export function communitySection({ community }) {
   if (!items.length) return null;
   return section(
     { id: 'community', eyebrow: 'Community', title: 'Community leadership', action: { label: 'Details', href: 'comm.html' }, tone: 'tinted' },
-    h('div', { class: 'card-grid two' }, items.map(commCard))
+    h('div', { class: 'card-grid two' }, items.map((c) => commCard(c, true)))
   );
 }

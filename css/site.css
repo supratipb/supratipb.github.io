@@ -516,3 +516,11 @@ button { font: inherit; cursor: pointer; }
 .section { padding-block: 26px; }
 .section-head { margin-bottom: 16px; }
 @media (max-width: 720px) { .section { padding-block: 20px; } }
+
+/* Compact community cards on the home page */
+.comm-compact { padding: 14px 16px; gap: 8px; }
+.comm-compact .comm-head { gap: 12px; align-items: center; }
+.comm-compact .logo-box, .comm-compact .comm-head img { width: 40px; height: 40px; }
+.comm-compact .card-title { font-size: 1rem; }
+.comm-compact > p { font-size: .9rem; margin: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.comm-compact .card-actions { margin-top: 0; }
