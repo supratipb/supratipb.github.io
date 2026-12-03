@@ -51,7 +51,7 @@ export function certificationsSection({ certifications, site }) {
   for (const c of all.filter(isAi).sort(newest)) if (picked.length < max && !picked.includes(c)) picked.push(c);
   const shown = (picked.length ? picked : all.slice(0, max)).sort(newest);
   return section(
-    { id: 'certifications', eyebrow: 'Credentials', title: 'Top certifications', action: { label: `View all ${all.length}`, href: 'cert.html' } },
+    { id: 'certifications', eyebrow: 'Credentials', title: 'Certifications', action: { label: `View all ${all.length}`, href: 'cert.html' } },
     h('div', { class: 'mini-grid' }, shown.map(certMini))
   );
 }
