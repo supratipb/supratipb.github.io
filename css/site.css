@@ -390,3 +390,7 @@ button { font: inherit; cursor: pointer; }
 .pub-name { margin: 0 0 2px; font-family: var(--font-display); font-size: 1.5rem; color: var(--ink); }
 .pub-block .post-list { margin: 0; }
 .pub-block .post-row:first-child { padding-top: 22px; }
+.pub-intro .logo-box { width: 104px; height: 104px; border-radius: 16px; }
+.pub-intro .logo-img { padding: 10px; }
+.pub-intro { gap: 22px; }
+@media (max-width: 600px) { .pub-intro .logo-box { width: 72px; height: 72px; } .pub-intro { gap: 14px; } }
