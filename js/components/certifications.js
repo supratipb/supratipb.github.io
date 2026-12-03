@@ -28,16 +28,31 @@ export function certCard(cert, { showExpired = false } = {}) {
   );
 }
 
-/** Homepage: a handful of featured certifications + link to the full page. */
+/** Compact card for the homepage: small badge, name, issuer · date, and the credential link. */
+function certMini(cert) {
+  const badge = img(cert.image, `${cert.name} badge`, { class: 'mini-badge', width: 56, height: 56 });
+  const meta = [cert.issuer, cert.issued ? format(cert.issued) : null].filter(Boolean).join(' · ');
+  return h(
+    'article',
+    { class: `cert-mini${cert.url ? ' has-link' : ''}` },
+    h('div', { class: 'mini-art' }, badge),
+    h('div', { class: 'mini-body' }, h('h3', { class: 'mini-name', text: cert.name }), h('p', { class: 'mini-meta', text: meta }), cert.url ? link('View credential', cert.url, { class: 'text-link mini-link', newTab: true }, ' ', icon('external', { size: 12 })) : null)
+  );
+}
+
+/** Homepage: featured certifications mixed with the newest AI credentials, in compact boxes. */
 export function certificationsSection({ certifications, site }) {
   const all = certifications.items || [];
   if (!all.length) return null;
-  const max = site.options?.homeFeaturedCertifications ?? 8;
-  const featured = all.filter((c) => c.featured).slice(0, max);
-  const shown = featured.length ? featured : all.slice(0, max);
+  const max = site.options?.homeFeaturedCertifications ?? 12;
+  const isAi = (c) => Array.isArray(c.tags) && c.tags.map((t) => String(t).toLowerCase()).includes('ai');
+  const newest = (x, y) => String(y.issued || '').localeCompare(String(x.issued || ''));
+  const picked = all.filter((c) => c.featured).slice(0, max);
+  for (const c of all.filter(isAi).sort(newest)) if (picked.length < max && !picked.includes(c)) picked.push(c);
+  const shown = (picked.length ? picked : all.slice(0, max)).sort(newest);
   return section(
-    { id: 'certifications', eyebrow: 'Credentials', title: 'Certifications & learning', intro: `${all.length} certifications across cloud, architecture, DevOps, data and security.`, action: { label: `View all ${all.length}`, href: 'cert.html' } },
-    h('div', { class: 'cert-grid' }, shown.map((c) => certCard(c, { showExpired: site.options?.showExpiredBadge })))
+    { id: 'certifications', eyebrow: 'Credentials', title: 'Certifications & AI credentials', intro: `${all.length} certifications across cloud, architecture, DevOps, data, security and AI.`, action: { label: `View all ${all.length}`, href: 'cert.html' } },
+    h('div', { class: 'mini-grid' }, shown.map(certMini))
   );
 }
 
