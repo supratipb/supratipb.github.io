@@ -360,3 +360,12 @@ button { font: inherit; cursor: pointer; }
   .cert-name { font-size: .92rem; }
 }
 @media (prefers-reduced-motion: reduce) { .cert-tile { transition: none; } .cert-tile.has-link:hover { transform: none; } }
+
+/* Homepage AI section: tile grid */
+.ai-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 235px), 1fr)); gap: 18px; }
+.ai-tile .cert-body { gap: 8px; }
+.ai-meta { text-transform: none; letter-spacing: 0; font-weight: 500; font-size: .84rem; }
+.ai-tile .cert-link { margin-top: auto; padding-top: 6px; }
+.cert-tile .cert-link { margin-top: auto; padding-top: 2px; }
+.ai-tile .cert-art { color: var(--accent); }
+@media (max-width: 900px) { .ai-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); gap: 12px; } }

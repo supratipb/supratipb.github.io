@@ -29,8 +29,9 @@ export function certCard(cert, { showExpired = false, showGroup = false, feature
       'div',
       { class: 'cert-body' },
       h('p', { class: 'cert-issuer', text: cert.issuer }),
-      h('h3', { class: 'cert-name' }, cert.url ? link(cert.name, cert.url, { class: 'cert-link', newTab: true }) : cert.name),
-      h('p', { class: 'cert-chips' }, cert.issued ? h('span', { class: 'chip', text: `Issued ${format(cert.issued)}` }) : null, st ? h('span', { class: `chip chip-${st.cls}`, text: st.text }) : null)
+      h('h3', { class: 'cert-name', text: cert.name }),
+      h('p', { class: 'cert-chips' }, cert.issued ? h('span', { class: 'chip', text: `Issued ${format(cert.issued)}` }) : null, st ? h('span', { class: `chip chip-${st.cls}`, text: st.text }) : null),
+      cert.url ? link('View credential', cert.url, { class: 'text-link cert-link', newTab: true }, ' ', icon('external', { size: 14 })) : null
     )
   );
 }
