@@ -2,17 +2,19 @@ import { h } from '../core/dom.js';
 import { format, duration, sortKey } from '../core/dates.js';
 import { section } from './common.js';
 
-function job(item, index) {
+function job(item) {
   const current = !item.end;
   const period = `${format(item.start)} – ${current ? 'Present' : format(item.end)}`;
   return h(
     'li',
     { class: `tl-item${current ? ' is-current' : ''}` },
-    h('span', { class: 'tl-dot', 'aria-hidden': 'true' }),
+    // Left: dates. Middle: rail + dot. Right: details.
+    h('p', { class: 'tl-when' }, h('time', { text: period }), h('span', { class: 'tl-dur', text: item.duration || duration(item.start, item.end) })),
+    h('span', { class: 'tl-rail', 'aria-hidden': 'true' }, h('span', { class: 'tl-dot' })),
     h(
       'article',
       { class: 'card tl-card' },
-      h('div', { class: 'tl-head' }, h('h3', { class: 'tl-company', text: item.company }), h('p', { class: 'tl-period' }, h('time', { text: period }), ' · ', item.duration || duration(item.start, item.end))),
+      h('h3', { class: 'tl-company', text: item.company }),
       h('p', { class: 'tl-meta' }, h('span', { class: 'tl-role', text: item.role }), item.domain ? h('span', { class: 'pill', text: item.domain }) : null, current ? h('span', { class: 'pill pill-live', text: 'Current' }) : null),
       item.bullets?.length ? h('ul', { class: 'bullets' }, item.bullets.map((b) => h('li', { text: String(b) }))) : null
     )

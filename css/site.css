@@ -154,15 +154,22 @@ button { font: inherit; cursor: pointer; }
 .skill-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 20px; }
 .skill-card .card-title { margin-bottom: 14px; }
 
-/* ---------- Timeline ---------- */
-.timeline { position: relative; display: grid; gap: 20px; padding-left: 34px; }
-.timeline::before { content: ""; position: absolute; left: 9px; top: 10px; bottom: 10px; width: 2px; background: linear-gradient(var(--accent), var(--line-strong)); border-radius: 2px; }
-.tl-item { position: relative; }
-.tl-dot { position: absolute; left: -34px; top: 26px; width: 20px; height: 20px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent); }
+/* ---------- Timeline (dates on the left, rail in the middle, details on the right) ---------- */
+.timeline { display: block; }
+.tl-item { position: relative; display: grid; grid-template-columns: 11rem 34px 1fr; padding-bottom: 22px; }
+.tl-item:last-child { padding-bottom: 0; }
+.tl-when { grid-column: 1; text-align: right; padding: 22px 6px 0 0; font-weight: 650; color: var(--ink); line-height: 1.35; font-variant-numeric: tabular-nums; }
+.tl-when time { display: block; }
+.tl-dur { display: block; font-weight: 400; font-size: .85rem; color: var(--muted); margin-top: 2px; }
+.tl-rail { grid-column: 2; position: relative; }
+.tl-rail::before { content: ""; position: absolute; left: 50%; top: 0; bottom: -22px; width: 2px; margin-left: -1px; background: var(--line-strong); }
+.tl-item:first-child .tl-rail::before { top: 30px; }
+.tl-item:last-child .tl-rail::before { bottom: auto; height: 30px; }
+.tl-item:only-child .tl-rail::before { display: none; }
+.tl-dot { position: absolute; left: 50%; top: 24px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent); z-index: 1; }
 .is-current .tl-dot { background: var(--accent); box-shadow: 0 0 0 5px rgba(11, 107, 115, .18); }
-.tl-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; }
+.tl-card { grid-column: 3; }
 .tl-company { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; color: var(--ink); }
-.tl-period { font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .tl-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 4px 0 14px; }
 .tl-role { color: var(--accent-strong); font-weight: 650; }
 .bullets { display: grid; gap: 8px; }
@@ -283,9 +290,15 @@ button { font: inherit; cursor: pointer; }
   .brand-role { display: none; }
   .ai-row { flex-direction: column; gap: 8px; }
   .cert-card { padding: 14px; }
-  .timeline { padding-left: 28px; }
-  .tl-dot { left: -28px; }
-  .timeline::before { left: 6px; }
+  .tl-item { grid-template-columns: 22px 1fr; column-gap: 12px; }
+  .tl-when { grid-column: 2; grid-row: 1; text-align: left; padding: 0 0 8px; }
+  .tl-when time, .tl-dur { display: inline; }
+  .tl-dur::before { content: ' · '; }
+  .tl-rail { grid-column: 1; grid-row: 1 / span 2; }
+  .tl-card { grid-column: 2; grid-row: 2; }
+  .tl-dot { top: 4px; }
+  .tl-item:first-child .tl-rail::before { top: 12px; }
+  .tl-item:last-child .tl-rail::before { height: 12px; }
   .page-hero-inner { padding-block: 40px 34px; }
 }
 
