@@ -1,0 +1,111 @@
+{
+  "name": "Supratip Banerjee",
+  "title": "Principal Architect",
+  "company": "CitiusTech",
+  "industry": "Healthcare",
+  "location": "Pune, India",
+  "tagline": "Driving enterprise architecture, cloud migration, application modernisation and AI-driven engineering across healthcare, telecom, and BFSI — from architecture design to hands-on delivery.",
+  "summary": [
+    "TOGAF® 9 certified Principal Architect with 20 years of experience leading enterprise architecture, digital transformation, cloud migration, application modernisation, and AI-driven software engineering across Healthcare, BFSI, Telecommunications, Retail, and Product Engineering. Leads architectural governance for multi-million-dollar engagements, delivering cloud-native enterprise platforms and modernisation initiatives.",
+    "Deep expertise across business, enterprise, and solution architecture, technology strategy, Agentic AI, the AI-Driven Development Lifecycle (AI-DLC), and technical pre-sales.",
+    "Recognised thought leader through technical publications, community contributions, and speaking engagements."
+  ],
+  "photo": {
+    "src": "assets/images/profile.jpg",
+    "alt": "Portrait of Supratip Banerjee"
+  },
+  "focusAreas": [
+    "Enterprise Architecture",
+    "Healthcare · HL7 · FHIR · DICOM",
+    "Cloud & Application Modernisation",
+    "Microservices · DDD · EDA",
+    "Generative & Agentic AI · AI-DLC",
+    "DevSecOps"
+  ],
+  "stats": [
+    {
+      "value": "20+",
+      "label": "Years experience"
+    },
+    {
+      "value": "7",
+      "label": "Companies"
+    },
+    {
+      "value": "6",
+      "label": "Domains"
+    }
+  ],
+  "contact": {
+    "emailUser": "supratip.banerjee",
+    "emailDomain": "yahoo.in"
+  },
+  "education": [
+    {
+      "degree": "M.Tech Artificial Intelligence & Machine Learning",
+      "institution": "BITS Pilani (WILP)",
+      "detail": "In progress",
+      "year": "Jul 2025 – Apr 2027"
+    },
+    {
+      "degree": "B.Tech Computer Science",
+      "institution": "MAKAUT",
+      "detail": "DGPA 8.18",
+      "year": "2007"
+    }
+  ],
+  "accolades": [
+    {
+      "title": "Impact Contributor award — Enterprise Pathology System delivery",
+      "context": "CitiusTech",
+      "year": "2026"
+    },
+    {
+      "title": "Award for contribution to the Cloud Engineering and Modernization Practice",
+      "context": "CitiusTech",
+      "year": "2025"
+    },
+    {
+      "title": "Quarterly Award — Thought Leadership in App Modernisation & Cloud Migration",
+      "context": "Principal Global Services",
+      "year": "2022"
+    },
+    {
+      "title": "Quarterly Award — Successful Cloud Production Deployment",
+      "context": "Principal Global Services",
+      "year": "2021"
+    },
+    {
+      "title": "Quarterly Award — Bringing Cloud Mindset Across BU",
+      "context": "Principal Global Services",
+      "year": "2020"
+    },
+    {
+      "title": "Code Jam Initiative presented at CEO level",
+      "context": "TCS Ideation Contest",
+      "year": "2017"
+    },
+    {
+      "title": "Star Performer Award",
+      "context": "TCS – Nielsen Leadership",
+      "year": "2014"
+    },
+    {
+      "title": "Certificate of Recognition by Client",
+      "context": "TCS",
+      "year": "2012 & 2013"
+    },
+    {
+      "title": "Best Team Player Award",
+      "context": "SecurView",
+      "year": "2007"
+    }
+  ],
+  "interests": [
+    "🎵 Singing",
+    "✈️ Travelling",
+    "📷 Photography",
+    "🎨 Painting",
+    "✍️ Writing"
+  ]
+}

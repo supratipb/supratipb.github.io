@@ -1,0 +1,55 @@
+import { h } from '../core/dom.js';
+import { icon } from '../core/icons.js';
+import { section } from './common.js';
+
+export function profileSection({ profile }) {
+  const details = [
+    profile.location && ['pin', 'Location', profile.location],
+    profile.company && ['building', 'Current employer', [profile.company, profile.industry].filter(Boolean).join(' · ')],
+    ...(profile.education || []).map((e) => ['cap', 'Education', [e.degree, [e.institution, e.detail, e.year].filter(Boolean).join(' · ')]]),
+  ].filter(Boolean);
+
+  return section(
+    { id: 'profile', eyebrow: 'Profile', title: 'Professional summary' },
+    h(
+      'div',
+      { class: 'profile-grid' },
+      h('div', { class: 'prose' }, (profile.summary || []).map((p) => h('p', { text: p }))),
+      h(
+        'dl',
+        { class: 'detail-card' },
+        details.map(([ic, label, value]) =>
+          h(
+            'div',
+            { class: 'detail-row' },
+            h('span', { class: 'detail-icon' }, icon(ic)),
+            h('div', {}, h('dt', { text: label }), h('dd', {}, Array.isArray(value) ? [value[0], h('br'), h('span', { class: 'muted', text: value[1] })] : value))
+          )
+        )
+      )
+    )
+  );
+}
+
+export function accoladesSection({ profile }) {
+  if (!profile.accolades?.length && !profile.interests?.length) return null;
+  return section(
+    { id: 'accolades', eyebrow: 'Recognition', title: 'Accolades & interests', tone: 'tinted' },
+    h(
+      'div',
+      { class: 'two-up' },
+      profile.accolades?.length
+        ? h(
+            'ul',
+            { class: 'accolades' },
+            profile.accolades.map((a) =>
+              h('li', {}, h('span', { class: 'accolade-year', text: a.year || '' }), h('div', {}, h('strong', { text: a.title }), a.context ? h('span', { class: 'muted', text: a.context }) : null))
+            )
+          )
+        : null,
+      profile.interests?.length
+        ? h('div', { class: 'card' }, h('h3', { class: 'card-title', text: 'Personal interests' }), h('ul', { class: 'chip-list' }, profile.interests.map((i) => h('li', { class: 'chip', text: i }))))
+        : null
+    )
+  );
+}

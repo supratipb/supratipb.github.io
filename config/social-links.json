@@ -1,0 +1,9 @@
+{
+  "_about": "Social profiles. 'featured': true shows the link in the hero, footer and contact section. 'show': false keeps it on file but hides it.",
+  "items": [
+    { "id": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/supratipb/",     "featured": true },
+    { "id": "medium",   "label": "Medium",   "url": "https://medium.com/@supratip-banerjee",     "featured": true },
+    { "id": "devto",    "label": "dev.to",   "url": "https://dev.to/supratipb",                  "featured": true },
+    { "id": "twitter",  "label": "Twitter",  "url": "https://twitter.com/supratip",              "featured": false, "show": false }
+  ]
+}

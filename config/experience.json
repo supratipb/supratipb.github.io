@@ -1,0 +1,91 @@
+{
+  "_about": "Most recent first. Dates are YYYY-MM. Leave 'end' as null for the current role. 'duration' is calculated automatically (add \"duration\": \"text\" to override).",
+  "items": [
+    {
+      "company": "CitiusTech",
+      "role": "Principal Architect",
+      "domain": "Healthcare",
+      "start": "2025-01",
+      "end": null,
+      "bullets": [
+        "Oversee architectural governance across multiple customer accounts representing multi-million-dollar total contract value, spanning application, data, cloud, DevOps, security, and AI engineering practices.",
+        "Architect cloud-native solutions for enterprise-grade healthcare applications, specialising in Medical Imaging and interoperability standards such as HL7, FHIR, and DICOM.",
+        "Drive modernisation of legacy systems using Microservices, Event-Driven Architecture, and AI-Driven Development Lifecycle (AI-DLC) practices.",
+        "Partner with business stakeholders, cross-functional teams, and customer architects to shape business, enterprise, and solution architecture.",
+        "Contribute to the AI & Cloud Practice, building internal tools and accelerators that support delivery capability.",
+        "Participate in RFP/RFI activities and business development, showcasing technology capabilities to help win new accounts."
+      ]
+    },
+    {
+      "company": "EXFO",
+      "role": "Senior Architect, R&D",
+      "domain": "Telecom",
+      "start": "2023-11",
+      "end": "2024-12",
+      "bullets": [
+        "Led digital transformation and modernisation initiatives aligned with business and technology goals.",
+        "Led AWS cloud migration and modernisation, boosting MongoDB database performance 50% through purging, partitioning, replication, and archiving.",
+        "Designed cloud-native Microservices architectures for scalable, resilient, and secure enterprise applications.",
+        "Created and reviewed architecture artifacts including conceptual, system, deployment, security, HLD, and LLD designs."
+      ]
+    },
+    {
+      "company": "Principal Global Services",
+      "role": "Solutions Architect",
+      "domain": "BFSI",
+      "start": "2019-06",
+      "end": "2023-11",
+      "bullets": [
+        "Drove digital transformation, cloud adoption, and hyper-automation for enterprise BFSI applications.",
+        "Architected cloud-native Microservices using Domain-Driven Design, Event-Driven Architecture, and modern full-stack technologies, migrating multiple legacy applications to AWS.",
+        "Led end-to-end solution architecture: requirements, event storming, HLD/LLD, security, NFRs, architecture risk assessments (NIST/OWASP), design reviews, and technical governance.",
+        "Established DevSecOps, CI/CD, Infrastructure as Code (Terraform), and hybrid cloud architectures across AWS, Azure, GCP, and on-premises environments."
+      ]
+    },
+    {
+      "company": "Tata Consultancy Services",
+      "role": "Technical Architect",
+      "domain": "Retail · Market Research",
+      "start": "2012-07",
+      "end": "2019-05",
+      "bullets": [
+        "Led Agile (Scrum) delivery across multiple functional teams; designed and developed enterprise applications using Java, ReactJS, AngularJS, and PostgreSQL.",
+        "Provided technical leadership — planning, mentoring, and performance management — for a team of 50+ engineers; managed estimates, risks, quality, and process improvements.",
+        "Onsite Technical Architect at Nielsen, Pennsylvania, USA (Jun 2014 – Oct 2016) — managed the TCS-Nielsen client relationship and cross-functional, multi-geography delivery teams; led requirements, solution design and technical architecture; created client proposals and POCs."
+      ]
+    },
+    {
+      "company": "Decos Software",
+      "role": "Technical Lead",
+      "domain": "Software Dev",
+      "start": "2011-12",
+      "end": "2012-07",
+      "bullets": [
+        "Built reporting portal using Java, Hibernate, Spring, jQuery and SQL Server.",
+        "Complex database query development, fine-tuning and client management."
+      ]
+    },
+    {
+      "company": "Atos Syntel",
+      "role": "Sr. Analyst Programmer",
+      "domain": "Healthcare",
+      "start": "2010-03",
+      "end": "2011-12",
+      "bullets": [
+        "Reverse-engineered legacy Java/J2EE code; created pseudo code, use cases and flow diagrams.",
+        "Authored coding standards document approved and appreciated by client."
+      ]
+    },
+    {
+      "company": "SecurView Systems",
+      "role": "Software Developer",
+      "domain": "Security",
+      "start": "2007-06",
+      "end": "2010-02",
+      "bullets": [
+        "Full-cycle product development using Java, J2EE, Echo2, Hibernate and PostgreSQL.",
+        "Single-handedly built a cross-module search engine and full DevOps ecosystem (CVS, Maven, Ant, CI/CD) from scratch."
+      ]
+    }
+  ]
+}

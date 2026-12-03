@@ -1,0 +1,17 @@
+{
+  "items": [
+    {
+      "title": "Example: Medical imaging platform modernisation",
+      "summary": "One or two sentences describing the initiative and its outcome. Replace with your own text.",
+      "industry": "Healthcare",
+      "role": "Principal Architect",
+      "period": "2025",
+      "technologies": ["FHIR", "DICOM", "Microservices", "AWS"],
+      "image": "assets/images/projects/example.png",
+      "imageAlt": "Architecture diagram of the platform",
+      "links": [{ "label": "Case study", "url": "https://example.com/case-study" }],
+      "tags": ["ai"],
+      "featured": true
+    }
+  ]
+}
