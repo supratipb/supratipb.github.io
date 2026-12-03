@@ -27,7 +27,7 @@ export function aiSection({ certifications, speaking, projects, blog, site }) {
         return h(
           'article',
           { class: `cert-tile ai-tile${r.url ? ' has-link' : ''}` },
-          h('div', { class: 'cert-art' }, h('div', { class: 'cert-badge-wrap' }, pic || icon('award', { size: 44 })), h('span', { class: 'cert-group-tag', text: r.kind })),
+          h('div', { class: 'cert-art' }, h('div', { class: 'cert-badge-wrap' }, pic || icon('award', { size: 44 })), r.kind === 'Certification' ? null : h('span', { class: 'cert-group-tag', text: r.kind })),
           h('div', { class: 'cert-body' }, h('h3', { class: 'cert-name', text: r.title }), r.meta ? h('p', { class: 'cert-issuer ai-meta', text: r.meta }) : null, r.url ? link(r.cta, r.url, { class: 'text-link cert-link', newTab: true }, ' ', icon('external', { size: 14 })) : null)
         );
       })
