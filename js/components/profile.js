@@ -6,7 +6,7 @@ export function detailsCard(profile) {
   const details = [
     profile.location && ['pin', 'Location', profile.location],
     profile.company && ['building', 'Current employer', [profile.company, profile.industry].filter(Boolean).join(' · ')],
-    ...(profile.education || []).map((e) => ['cap', 'Education', [e.degree, [e.institution, e.detail, e.year].filter(Boolean).join(' · ')]]),
+    (profile.education || []).length && ['cap', 'Education', (profile.education || []).map((e) => [e.degree, [e.institution, e.detail, e.year].filter(Boolean).join(' · ')])],
   ].filter(Boolean);
   return h(
     'dl',
@@ -16,7 +16,7 @@ export function detailsCard(profile) {
         'div',
         { class: 'detail-row' },
         h('span', { class: 'detail-icon' }, icon(ic)),
-        h('div', {}, h('dt', { text: label }), h('dd', {}, Array.isArray(value) ? [value[0], h('br'), h('span', { class: 'muted', text: value[1] })] : value))
+        h('div', {}, h('dt', { text: label }), h('dd', {}, Array.isArray(value) ? value.map(([title, sub]) => h('div', { class: 'detail-entry' }, title, h('br'), h('span', { class: 'muted', text: sub }))) : value))
       )
     )
   );
