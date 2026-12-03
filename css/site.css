@@ -335,3 +335,19 @@ button { font: inherit; cursor: pointer; }
 .post-thumb { display: block; border-radius: 6px; overflow: hidden; background: var(--tint); aspect-ratio: 3 / 2; }
 .post-img { width: 100%; height: 100%; object-fit: cover; display: block; }
 @media (max-width: 600px) { .post-row.has-img { grid-template-columns: 1fr 104px; gap: 14px; align-items: start; } .post-row.has-img .post-summary { display: none; } }
+
+/* Certifications page: toolbar, hover polish, empty state */
+.cert-toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 14px; }
+.cert-search { flex: 1 1 280px; min-width: 0; padding: 12px 16px 12px 42px; font: inherit; color: var(--text); border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23566174' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 15px center; }
+.cert-search:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+.segmented { display: inline-flex; padding: 3px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); }
+.segmented button { border: 0; background: transparent; font: inherit; font-size: .9rem; padding: 8px 16px; border-radius: 999px; cursor: pointer; color: var(--muted); }
+.segmented button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.cert-card { transition: transform .15s ease, box-shadow .15s ease; }
+.cert-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lift); }
+.cert-badge-wrap { border-radius: 12px; background: var(--tint); }
+.cert-badge { padding: 4px; }
+.cert-group-tag { display: inline-block; margin-bottom: 6px; padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-strong); font-size: .72rem; font-weight: 600; }
+.cert-empty { text-align: center; padding: 48px 16px; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .cert-card { transition: none; } .cert-card:hover { transform: none; } }
+@media (max-width: 600px) { .segmented { width: 100%; } .segmented button { flex: 1; } }
