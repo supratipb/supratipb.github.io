@@ -48,7 +48,7 @@ export function certificationsSection({ certifications, site }) {
   );
 }
 
-/** Full certifications page: sticky category sidebar, search, sort, highlights. */
+/** Full certifications page: sticky category sidebar, search and sort. */
 export function certificationsBoard({ certifications, site }) {
   const all = certifications.items || [];
   if (!all.length) return h('div', { class: 'container' }, empty('No certifications published yet.'));
@@ -82,10 +82,6 @@ export function certificationsBoard({ certifications, site }) {
       items.forEach((c) => shown.add(c));
       if (items.length) board.append(grid(items, { showGroup: true }));
     } else {
-      if (active === 'All' && !query) {
-        const hl = all.filter((c) => c.featured).sort(byNewest).slice(0, 6);
-        if (hl.length) board.append(h('section', { class: 'cert-group cert-highlights', 'aria-labelledby': 'g-hl' }, h('h2', { class: 'group-title', id: 'g-hl' }, 'Highlights'), grid(hl, { featured: true })));
-      }
       for (const g of groupNames.filter((n) => active === 'All' || n === active)) {
         const items = all.filter((c) => inGroup(c, g) && matches(c)).sort(byNewest); // alsoIn: shown here too, without extra count
         if (!items.length) continue;

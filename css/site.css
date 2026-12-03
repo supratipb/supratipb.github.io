@@ -343,12 +343,10 @@ button { font: inherit; cursor: pointer; }
 .chip-expired { background: #f6e3e3; color: var(--danger); }
 .cert-tile.is-expired { opacity: .75; }
 .cert-tile.is-featured { border-top: 3px solid var(--gold); }
-.cert-highlights .cert-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
 .cert-empty { text-align: center; padding: 56px 16px; color: var(--muted); }
 @media (max-width: 900px) {
   .cert-layout { grid-template-columns: minmax(0, 1fr); gap: 22px; }
-  .cert-highlights .cert-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); }
-  .cert-side { position: static; max-height: none; }
+    .cert-side { position: static; max-height: none; }
   .cert-rail { flex-direction: row; overflow-x: auto; padding: 2px 0 8px; gap: 8px; scrollbar-width: thin; }
   .rail-btn { width: auto; flex: none; white-space: nowrap; border: 1px solid var(--line-strong); border-radius: 999px; padding: 7px 14px; background: var(--surface); }
   .rail-btn[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); box-shadow: none; }
