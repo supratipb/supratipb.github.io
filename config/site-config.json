@@ -8,11 +8,11 @@
   "footerNote": "",
   "options": {
     "showExpiredBadge": false,
-    "homeLatestTalks": 3,
-    "homeLatestBlogs": 3,
-    "homePublishers": 4,
-    "homeFeaturedCertifications": 8,
-    "homeAiItems": 8
+    "homeLatestTalks": 2,
+    "homeLatestBlogs": 2,
+    "homePublishers": 2,
+    "homeFeaturedCertifications": 6,
+    "homeAiItems": 4
   },
   "analytics": {
     "_note": "The old cert.html loaded Universal Analytics (UA-175660554-1), which Google shut down in 2023, so it no longer records anything. It is NOT loaded. To use Google Analytics 4, set enabled to true and put your G-XXXXXXXX id in measurementId.",

@@ -1,6 +1,6 @@
 import { h } from '../core/dom.js';
 import { icon } from '../core/icons.js';
-import { section } from './common.js';
+import { section, expandable } from './common.js';
 
 export function profileSection({ profile }) {
   const details = [
@@ -33,20 +33,22 @@ export function profileSection({ profile }) {
 
 export function accoladesSection({ profile }) {
   if (!profile.accolades?.length && !profile.interests?.length) return null;
+  const list = profile.accolades?.length
+    ? h(
+        'ul',
+        { class: 'accolades' },
+        profile.accolades.map((a) =>
+          h('li', {}, h('span', { class: 'accolade-year', text: a.year || '' }), h('div', {}, h('strong', { text: a.title }), a.context ? h('span', { class: 'muted', text: a.context }) : null))
+        )
+      )
+    : null;
+  const toggle = list ? expandable([...list.children], 4, 'awards') : null;
   return section(
     { id: 'accolades', eyebrow: 'Recognition', title: 'Accolades & interests', tone: 'tinted' },
     h(
       'div',
       { class: 'two-up' },
-      profile.accolades?.length
-        ? h(
-            'ul',
-            { class: 'accolades' },
-            profile.accolades.map((a) =>
-              h('li', {}, h('span', { class: 'accolade-year', text: a.year || '' }), h('div', {}, h('strong', { text: a.title }), a.context ? h('span', { class: 'muted', text: a.context }) : null))
-            )
-          )
-        : null,
+      list ? h('div', {}, list, toggle ? h('div', { class: 'center' }, toggle) : null) : null,
       profile.interests?.length
         ? h('div', { class: 'card' }, h('h3', { class: 'card-title', text: 'Personal interests' }), h('ul', { class: 'chip-list' }, profile.interests.map((i) => h('li', { class: 'chip', text: i }))))
         : null

@@ -65,7 +65,7 @@ async function home(ctx) {
       continue;
     }
     try {
-      const node = key === 'experience' ? build(data, { collapseAfter: 4 }) : build(data);
+      const node = key === 'experience' ? build(data, { collapseAfter: 2 }) : build(data);
       if (node) out.push(node);
     } catch (e) {
       console.error(`Section "${key}" failed to render`, e);

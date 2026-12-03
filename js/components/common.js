@@ -54,3 +54,19 @@ export function empty(message) {
 export function tagList(tags, cls = 'chip') {
   return h('ul', { class: 'chip-list' }, (tags || []).map((t) => h('li', { class: cls, text: t })));
 }
+
+/** Hides all but the first `keep` elements and returns a "Show all" toggle button (or null if nothing to hide). */
+export function expandable(elements, keep, noun) {
+  const extra = elements.slice(keep);
+  if (extra.length < 2) return null;
+  extra.forEach((el) => (el.hidden = true));
+  const label = `Show all ${noun} (${extra.length} more)`;
+  const btn = h('button', { class: 'btn btn-outline', type: 'button', 'aria-expanded': 'false' }, label);
+  btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    extra.forEach((el) => (el.hidden = !open));
+    btn.setAttribute('aria-expanded', String(open));
+    btn.textContent = open ? 'Show less' : label;
+  });
+  return btn;
+}
