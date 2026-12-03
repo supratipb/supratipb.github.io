@@ -1,6 +1,5 @@
 import { h, link, img } from '../core/dom.js';
 import { icon } from '../core/icons.js';
-import { expandable } from './common.js';
 import { detailsCard } from './profile.js';
 
 export function emailAddress(profile) {
@@ -13,7 +12,19 @@ export function homeHero({ profile, social }) {
   const featured = (social.items || []).filter((s) => s.show !== false && s.featured);
   const photo = img(profile.photo?.src, profile.photo?.alt || profile.name, { class: 'intro-photo', width: 600, height: 800, loading: 'eager', fetchpriority: 'high' });
   const paras = (profile.summary || []).map((p) => h('p', { text: p }));
-  const more = expandable(paras, 1, 'of the summary');
+  const extra = paras.slice(1);
+  let more = null;
+  if (extra.length) {
+    extra.forEach((el) => (el.hidden = true));
+    more = h('button', { class: 'inline-more', type: 'button', 'aria-expanded': 'false' }, 'more');
+    more.addEventListener('click', () => {
+      const open = more.getAttribute('aria-expanded') !== 'true';
+      extra.forEach((el) => (el.hidden = !open));
+      more.setAttribute('aria-expanded', String(open));
+      more.textContent = open ? 'less' : 'more';
+    });
+    paras[0].append(' ', more); // sits right where the first paragraph ends
+  }
   return h(
     'section',
     { class: 'intro', id: 'about' },
@@ -26,7 +37,7 @@ export function homeHero({ profile, social }) {
         { class: 'intro-copy' },
         h('p', { class: 'eyebrow', text: [profile.title, profile.company].filter(Boolean).join(' · ') }),
         h('h1', { class: 'intro-name', text: profile.name }),
-        h('div', { class: 'prose' }, paras, more ? h('div', { class: 'prose-more' }, more) : null),
+        h('div', { class: 'prose' }, paras),
         h('div', { class: 'hero-actions' }, link('Get in touch', '#contact', { class: 'btn btn-primary' }, icon('arrow', { size: 16 })), featured.slice(0, 2).map((s) => link(s.label, s.url, { class: 'btn btn-outline' })))
       ),
       h('aside', { class: 'intro-details', 'aria-label': 'Key details' }, detailsCard(profile))
