@@ -528,3 +528,14 @@ button { font: inherit; cursor: pointer; }
 /* Inline "more" toggle at the end of the summary paragraph */
 .inline-more { background: none; border: 0; padding: 0; font: inherit; font-weight: 600; color: var(--accent); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .inline-more:hover { color: var(--accent-strong); }
+
+/* Slimmer details card beside the intro so it matches the height of the text */
+@media (min-width: 1001px) {
+  .intro-grid { grid-template-columns: 170px minmax(0, 1fr) 360px; }
+  .intro-details .detail-card { padding: 2px 16px; }
+  .intro-details .detail-row { padding: 8px 0; gap: 12px; }
+  .intro-details .detail-icon { width: 30px; height: 30px; border-radius: 8px; }
+  .intro-details .detail-row dt { font-size: .68rem; }
+  .intro-details .detail-row dd { font-size: .9rem; line-height: 1.35; }
+  .intro-details .detail-row dd .muted { font-size: .8rem; }
+}
