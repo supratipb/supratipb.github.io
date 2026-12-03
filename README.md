@@ -47,7 +47,7 @@ js/                     ← site code (you don't need to edit)
   components/  hero, profile, skills, experience, projects, ai, certifications,
                publications, speaking, community, blog, contact, common
 css/site.css
-assets/ files/ profile.png     ← images & documents (unchanged from before)
+assets/ files/                   ← images & documents
 tools/check-config.py          ← optional pre-publish checker (needs Python on YOUR computer only)
 ```
 
