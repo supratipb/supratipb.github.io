@@ -334,9 +334,9 @@ button { font: inherit; cursor: pointer; }
 .cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 20px; }
 .cert-tile { position: relative; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
 .cert-tile.has-link:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); border-color: var(--line-strong); }
-.cert-art { position: relative; display: grid; place-items: center; padding: 34px 16px 22px; background: radial-gradient(150px 120px at 50% 50%, #fff, var(--tint)); border-bottom: 1px solid var(--line); }
+.cert-art { position: relative; display: grid; place-items: center; padding: 34px 16px 22px; background: #fff; }
 .cert-badge-wrap { width: 100%; height: 128px; display: grid; place-items: center; }
-.cert-badge { width: auto; height: 128px; max-width: 100%; object-fit: contain; filter: drop-shadow(0 8px 12px rgba(11, 27, 46, .18)); transition: transform .2s ease; }
+.cert-badge { width: auto; height: 128px; max-width: 100%; object-fit: contain; filter: drop-shadow(0 4px 8px rgba(11, 27, 46, .12)); transition: transform .2s ease; }
 .cert-tile.has-link:hover .cert-badge { transform: scale(1.06); }
 .cert-group-tag { position: absolute; top: 10px; left: 10px; max-width: calc(100% - 20px); padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-strong); font-size: .68rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cert-body { display: flex; flex-direction: column; gap: 6px; padding: 16px 16px 18px; flex: 1; }
