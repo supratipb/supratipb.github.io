@@ -1,5 +1,5 @@
 {
-  "_about": "Grouped by publisher. Add an article to a publisher's 'articles' list, or add a new publisher object. 'date' (YYYY-MM) is optional.",
+  "_about": "TechBeacon links point to Internet Archive copies because techbeacon.com is offline. Grouped by publisher. Add an article to a publisher's 'articles' list, or add a new publisher object. 'date' (YYYY-MM) is optional.",
   "items": [
     { "name": "DEVOPS digest", "logo": "files/pub_icons/devops-digest.jpg",
       "description": "DEVOPSdigest is an online publication and blog covering DevOps and related technologies. Selected responses featured in published articles.",
@@ -19,8 +19,8 @@
     { "name": "TechBeacon", "logo": "files/pub_icons/techbeacon-1.png",
       "description": "TechBeacon is an information hub for DevOps, IT and security professionals seeking guidance to real business challenges. Selected responses featured in published articles.",
       "articles": [
-        { "title": "Improve IT Observability", "url": "https://techbeacon.com/app-dev-testing/how-improve-your-it-observability-systems" },
-        { "title": "Container Orchestration Challenges", "url": "https://techbeacon.com/enterprise-it/3-container-orchestration-challenges-tackle-head" }
+        { "title": "Improve IT Observability", "url": "https://web.archive.org/web/20240425131020/https://techbeacon.com/app-dev-testing/how-improve-your-it-observability-systems" },
+        { "title": "Container Orchestration Challenges", "url": "https://web.archive.org/web/20230130022248/https://techbeacon.com/enterprise-it/3-container-orchestration-challenges-tackle-head" }
       ] },
     { "name": "The Enterprisers Project", "logo": "files/pub_icons/enterprise-project-logo.jpg",
       "description": "The Enterprisers Project is an online publication and community helping CIOs and IT leaders solve problems. Selected responses featured in published articles.",
