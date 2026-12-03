@@ -1,14 +1,95 @@
 {
   "_about": "'platforms' = places you blog (shown on the Blog page). 'posts' = individual articles (optional; newest first by 'date', YYYY-MM-DD or YYYY-MM). Posts appear on the Blog page and the homepage automatically.",
   "platforms": [
-    { "name": "Dev.to", "logo": "files/blog_icons/dev_to.png", "since": "2020-06",
-      "title": "AWS Community Builder Activity", "category": "AWS Community",
+    {
+      "name": "Dev.to",
+      "logo": "files/blog_icons/dev_to.png",
+      "since": "2020-06",
+      "title": "AWS Community Builder Activity",
+      "category": "AWS Community",
       "description": "The AWS Community Builders program offers technical resources, mentorship, and networking opportunities to AWS enthusiasts and emerging thought leaders who are passionate about sharing knowledge and connecting with the technical community.",
-      "url": "https://dev.to/supratipb" },
-    { "name": "Medium", "logo": "files/blog_icons/medium.png", "since": "2019",
-      "title": "Medium", "category": "Tech Writing",
+      "url": "https://dev.to/supratipb"
+    },
+    {
+      "name": "Medium",
+      "logo": "files/blog_icons/medium.png",
+      "since": "2019",
+      "title": "Medium",
+      "category": "Tech Writing",
       "description": "I keep learning about technology, tools, and platforms and writing about my experiences. Find blogs on topics like Cloud, DevOps, Design, Architecture, Software Development and more.",
-      "url": "https://supratip-banerjee.medium.com/" }
+      "url": "https://supratip-banerjee.medium.com/"
+    }
   ],
-  "posts": []
+  "posts": [
+    {
+      "title": "Building a Production-Ready Agentic AI System on AWS",
+      "url": "https://supratip-banerjee.medium.com/building-a-production-ready-agentic-ai-system-on-aws-langgraph-crewai-bedrock-sagemaker-and-70547d9ae51a",
+      "date": "2025-12-31",
+      "category": "Medium · Agentic AI",
+      "summary": "Using LangGraph, CrewAI, Bedrock and SageMaker to move agentic AI from demos to production."
+    },
+    {
+      "title": "Unified Observability Through Open Standards and Distributed Tracing",
+      "url": "https://supratip-banerjee.medium.com/unified-observability-through-open-standards-and-distributed-tracing-bbf1dfd8c024",
+      "date": "2025-11-23",
+      "category": "Medium · Observability",
+      "summary": "One consistent view across the parts of a distributed system, built on open standards."
+    },
+    {
+      "title": "Exploring eBPF for Enhanced Performance and Security",
+      "url": "https://supratip-banerjee.medium.com/exploring-ebpf-for-enhanced-performance-and-security-937a88e4ab95",
+      "date": "2025-07-03",
+      "category": "Medium · Observability",
+      "summary": "How eBPF runs small programs in the kernel to improve performance monitoring and security."
+    },
+    {
+      "title": "OpenTelemetry Metric Types for Enhanced Observability",
+      "url": "https://supratip-banerjee.medium.com/opentelemetry-metric-types-for-enhanced-observability-8342095fa0a4",
+      "date": "2024-11-07",
+      "category": "Medium · Observability",
+      "summary": "A guide to the OpenTelemetry metric types and when to use each."
+    },
+    {
+      "title": "Observability as Code: Automating Insights for a Seamless DevOps Experience",
+      "url": "https://supratip-banerjee.medium.com/observability-as-code-automating-insights-for-a-seamless-devops-experience-844b78c4a67e",
+      "date": "2024-10-12",
+      "category": "Medium · DevOps",
+      "summary": "Automating the setup and management of observability as part of modern DevOps."
+    },
+    {
+      "title": "Single Sign-On (SSO) using AWS Cognito and Azure AD",
+      "url": "https://dev.to/aws-builders/single-sign-on-sso-using-aws-cognito-and-azure-ad-2i68",
+      "date": "2022-07-23",
+      "category": "Dev.to · AWS",
+      "summary": "Setting up SSO between AWS Cognito and Azure AD."
+    },
+    {
+      "title": "Amazon S3 Deep Dive (part 1 – storage fundamentals)",
+      "url": "https://dev.to/aws-builders/amazon-s3-deep-dive-part-1-storage-fundamentals-1f54",
+      "date": "2021-07-18",
+      "category": "Dev.to · AWS",
+      "summary": "Storage fundamentals behind Amazon S3."
+    },
+    {
+      "title": "Amazon S3 Deep Dive (part 2 – buckets)",
+      "url": "https://dev.to/aws-builders/amazon-s3-deep-dive-part-2-buckets-aod",
+      "date": "2021-07-18",
+      "category": "Dev.to · AWS",
+      "summary": "A closer look at S3 buckets."
+    },
+    {
+      "title": "Create your first S3 bucket using AWS CDK",
+      "url": "https://dev.to/aws-builders/create-your-first-s3-bucket-using-aws-cdk-cj7",
+      "date": "2021-05-28",
+      "category": "Dev.to · AWS",
+      "summary": "A first AWS CDK project that creates an S3 bucket."
+    },
+    {
+      "title": "What is Infrastructure as Code? When to use Terraform, CDK, CloudFormation?",
+      "url": "https://dev.to/aws-builders/what-is-infrastructure-as-code-how-is-terraform-cdk-ansible-different-2fbe",
+      "date": "2021-05-23",
+      "category": "Dev.to · AWS",
+      "summary": "Infrastructure as Code explained, and how Terraform, CDK and CloudFormation differ."
+    }
+  ]
 }
