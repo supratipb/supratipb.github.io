@@ -13,12 +13,12 @@ function dateLine(cert, showExpired) {
 
 function status(cert, showExpired) {
   if (cert.expires === null) return { cls: 'ok', text: 'No expiry' };
-  if (cert.expires) return isPast(cert.expires) && showExpired ? { cls: 'expired', text: `Expired ${format(cert.expires)}` } : { cls: 'ok', text: `Valid till ${format(cert.expires)}` };
+  if (cert.expires) return isPast(cert.expires) && showExpired ? { cls: 'expired', text: `Expired ${format(cert.expires)}` } : { cls: isPast(cert.expires) ? 'lapsed' : 'ok', text: `Valid till ${format(cert.expires)}` };
   return null;
 }
 
 export function certCard(cert, { showExpired = false, showGroup = false, featured = false } = {}) {
-  const badge = img(cert.image, `${cert.name} badge`, { class: 'cert-badge', width: 88, height: 88 });
+  const badge = img(cert.image, `${cert.name} badge`, { class: 'cert-badge', height: 128 });
   const st = status(cert, showExpired);
   const expired = st?.cls === 'expired';
   return h(

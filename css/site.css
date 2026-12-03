@@ -331,12 +331,13 @@ button { font: inherit; cursor: pointer; }
 .filters:not([open]) .filter-count { display: none; }
 /* ===== Certifications: sidebar + badge tiles ===== */
 
-.cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 18px; }
+.cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 20px; }
 .cert-tile { position: relative; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
 .cert-tile.has-link:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); border-color: var(--line-strong); }
-.cert-art { position: relative; display: grid; place-items: center; padding: 26px 16px 18px; background: radial-gradient(120px 90px at 50% 40%, #fff, var(--tint)); border-bottom: 1px solid var(--line); }
-.cert-badge-wrap { width: 88px; height: 88px; display: grid; place-items: center; }
-.cert-badge { width: 88px; height: 88px; object-fit: contain; filter: drop-shadow(0 6px 10px rgba(11, 27, 46, .14)); }
+.cert-art { position: relative; display: grid; place-items: center; padding: 34px 16px 22px; background: radial-gradient(150px 120px at 50% 50%, #fff, var(--tint)); border-bottom: 1px solid var(--line); }
+.cert-badge-wrap { width: 100%; height: 128px; display: grid; place-items: center; }
+.cert-badge { width: auto; height: 128px; max-width: 100%; object-fit: contain; filter: drop-shadow(0 8px 12px rgba(11, 27, 46, .18)); transition: transform .2s ease; }
+.cert-tile.has-link:hover .cert-badge { transform: scale(1.06); }
 .cert-group-tag { position: absolute; top: 10px; left: 10px; max-width: calc(100% - 20px); padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-strong); font-size: .68rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cert-body { display: flex; flex-direction: column; gap: 6px; padding: 16px 16px 18px; flex: 1; }
 .cert-issuer { margin: 0; font-size: .72rem; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
@@ -348,14 +349,15 @@ button { font: inherit; cursor: pointer; }
 .cert-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: auto 0 0; padding-top: 8px; }
 .chip { font-size: .72rem; padding: 3px 9px; border-radius: 999px; background: var(--tint); color: var(--muted); }
 .chip-ok { background: #e3f1ea; color: #1d5e3c; }
+.chip-lapsed { background: var(--tint); color: var(--muted); }
 .chip-expired { background: #f6e3e3; color: var(--danger); }
 .cert-tile.is-expired { opacity: .75; }
 .cert-tile.is-featured { border-top: 3px solid var(--gold); }
 .cert-empty { text-align: center; padding: 56px 16px; color: var(--muted); }
 @media (max-width: 900px) {
   .cert-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); gap: 12px; }
-  .cert-art { padding: 18px 10px 14px; }
-  .cert-badge-wrap, .cert-badge { width: 68px; height: 68px; }
+  .cert-art { padding: 28px 10px 16px; }
+  .cert-badge-wrap, .cert-badge { height: 88px; }
   .cert-body { padding: 12px 12px 14px; }
   .cert-name { font-size: .92rem; }
 }

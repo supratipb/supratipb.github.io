@@ -23,7 +23,7 @@ export function aiSection({ certifications, speaking, projects, blog, site }) {
       'div',
       { class: 'ai-grid' },
       rows.slice(0, max).map((r) => {
-        const pic = r.image ? img(r.image, '', { class: 'cert-badge', width: 88, height: 88 }) : null;
+        const pic = r.image ? img(r.image, '', { class: 'cert-badge', height: 128 }) : null;
         return h(
           'article',
           { class: `cert-tile ai-tile${r.url ? ' has-link' : ''}` },
