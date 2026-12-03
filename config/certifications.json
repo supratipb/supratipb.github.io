@@ -728,6 +728,27 @@
       "tags": [
         "ai"
       ]
+    },
+    {
+      "name": "Academy Accreditation – Generative AI Fundamentals",
+      "issuer": "Databricks",
+      "group": "Generative & Agentic AI",
+      "tags": [
+        "ai"
+      ],
+      "issued": "2025-05",
+      "expires": null,
+      "image": "files/icons/databricks-genai-fundamentals-badge.png",
+      "url": "https://credentials.databricks.com/19fe31da-7224-457c-8d24-b9709ab415a4#acc.m286xC5W"
+    },
+    {
+      "name": "Academy Accreditation – Databricks Lakehouse Fundamentals",
+      "issuer": "Databricks",
+      "group": "Data & Databases",
+      "issued": "2022-08",
+      "expires": null,
+      "image": "files/icons/databricks-lakehouse-fundamentals-badge.png",
+      "url": "https://credentials.databricks.com/11907e24-f717-418f-b123-2aad5997fb27#acc.2CF8Q1kn"
     }
   ],
   "groupOrder": [
