@@ -529,7 +529,3 @@ button { font: inherit; cursor: pointer; }
 .intro .detail-row dt { color: rgba(255, 255, 255, .6); }
 .intro .detail-row dd { color: #fff; }
 .intro .detail-row dd .muted { color: rgba(255, 255, 255, .7); }
-
-/* Focus-area tags in the intro */
-.intro-tags { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.intro-tags li { font-size: .82rem; font-weight: 600; padding: 5px 12px; border-radius: 999px; color: #fff; background: rgba(255,255,255,.08); border: 1px solid rgba(214,176,106,.45); }

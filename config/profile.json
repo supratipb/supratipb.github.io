@@ -130,7 +130,6 @@
       "text": "Cloud, DevOps, observability and AI, for DevOps Institute and AWS communities"
     }
   ],
-  "introTags": ["Enterprise Architecture", "Healthcare · HL7 · FHIR · DICOM", "Cloud & Application Modernisation", "Microservices · DDD · EDA", "Generative & Agentic AI · AI-DLC", "DevSecOps"],
   "pillars": [
     {
       "title": "Enterprise & solution architecture",
