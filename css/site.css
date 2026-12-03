@@ -511,3 +511,25 @@ button { font: inherit; cursor: pointer; }
 .intro-details .detail-card { box-shadow: none; background: var(--bg); }
 @media (max-width: 1000px) { .intro-grid { grid-template-columns: 120px minmax(0, 1fr); gap: 22px; } .intro-details { grid-column: 1 / -1; } .intro-photo { width: 120px; } }
 @media (max-width: 600px) { .intro-grid { grid-template-columns: 1fr; padding-block: 24px; } .intro-figure { justify-self: start; } .intro-photo { width: 96px; } }
+
+/* Intro goes back to the dark hero look, keeping the summary and details */
+.intro { position: relative; overflow: hidden; background: var(--ink); color: #fff; border-bottom: 0; }
+.intro::before { content: ""; position: absolute; inset: 0; background: radial-gradient(900px 420px at 85% -10%, rgba(29, 143, 154, .28), transparent 70%); pointer-events: none; }
+.intro-grid { position: relative; }
+.intro .eyebrow { color: var(--gold); }
+.intro-name { color: #fff; }
+.intro .prose p { color: rgba(255, 255, 255, .84); }
+.intro-photo { box-shadow: 0 0 0 1px rgba(255, 255, 255, .25), 0 0 0 6px rgba(214, 176, 106, .22), 0 18px 36px rgba(0, 0, 0, .4); background: var(--ink-2); }
+.intro .btn-outline { color: #fff; border-color: rgba(255, 255, 255, .4); background: transparent; }
+.intro .btn-outline:hover { background: rgba(255, 255, 255, .12); color: #fff; }
+.intro .prose-more .btn-outline { color: var(--gold); border-color: rgba(214, 176, 106, .55); }
+.intro-details .detail-card { background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .16); box-shadow: none; }
+.intro .detail-row { border-bottom-color: rgba(255, 255, 255, .12); }
+.intro .detail-icon { background: rgba(255, 255, 255, .1); color: var(--gold); }
+.intro .detail-row dt { color: rgba(255, 255, 255, .6); }
+.intro .detail-row dd { color: #fff; }
+.intro .detail-row dd .muted { color: rgba(255, 255, 255, .7); }
+
+/* Focus-area tags in the intro */
+.intro-tags { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.intro-tags li { font-size: .82rem; font-weight: 600; padding: 5px 12px; border-radius: 999px; color: #fff; background: rgba(255,255,255,.08); border: 1px solid rgba(214,176,106,.45); }

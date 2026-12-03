@@ -27,7 +27,8 @@ export function homeHero({ profile, social }) {
         h('p', { class: 'eyebrow', text: [profile.title, profile.company].filter(Boolean).join(' · ') }),
         h('h1', { class: 'intro-name', text: profile.name }),
         h('div', { class: 'prose' }, paras, more ? h('div', { class: 'prose-more' }, more) : null),
-        h('div', { class: 'hero-actions' }, link('Get in touch', '#contact', { class: 'btn btn-primary' }, icon('arrow', { size: 16 })), featured.slice(0, 2).map((s) => link(s.label, s.url, { class: 'btn btn-outline' })))
+        (profile.introTags || []).length ? h('ul', { class: 'intro-tags', 'aria-label': 'Focus areas' }, profile.introTags.map((t) => h('li', { text: t }))) : null,
+        h('div', { class: 'hero-actions' }, link('Contact me','#contact', { class: 'btn btn-primary' }, icon('arrow', { size: 16 })), featured.slice(0, 2).map((s) => link(s.label, s.url, { class: 'btn btn-outline' })))
       ),
       h('aside', { class: 'intro-details', 'aria-label': 'Key details' }, detailsCard(profile))
     )
