@@ -215,3 +215,6 @@ To publish this redesign, review the `modernize-portfolio` branch, then merge it
 | One card is missing | A required field is missing — see console warning (F12). |
 | Image missing | Path typo or wrong letter case. |
 | Old content after publishing | Browser cache — hard refresh. |
+
+## Image credits
+The images in `assets/publications/stock-*.jpg` are free-to-use photos from [Unsplash](https://unsplash.com) (Unsplash License, attribution not required), used where an article has no picture of its own. The other images in `assets/publications/` come from the articles themselves.
