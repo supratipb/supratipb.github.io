@@ -21,12 +21,23 @@ function pubCard(p) {
 
 export const countArticles = (items) => items.reduce((n, p) => n + (p.articles?.length || 0), 0);
 
-/** Flat, Medium-style list of every article across all publishers. */
+/** One block per publisher (logo + description shown once), then a Medium-style list of its articles. */
 export function publicationsGrid({ publications }) {
   const items = publications.items || [];
   if (!items.length) return h('div', { class: 'container' }, empty('No publications yet.'));
-  const rows = items.flatMap((p) => (p.articles || []).filter((a) => a && a.title && a.url).map((a) => ({ title: a.title, url: a.url, date: a.date, summary: a.summary, category: [p.name, a.topic].filter(Boolean).join(' · '), image: p.logo, fit: 'contain' })));
-  return h('div', { class: 'container' }, h('h2', { class: 'group-title', text: 'Articles featuring my insights' }), postList(rows));
+  return h(
+    'div',
+    { class: 'container' },
+    items.map((p) => {
+      const rows = (p.articles || []).filter((a) => a && a.title && a.url).map((a) => ({ title: a.title, url: a.url, date: a.date, summary: a.summary, category: a.topic, image: a.image }));
+      return h(
+        'section',
+        { class: 'pub-block', 'aria-label': p.name },
+        h('div', { class: 'pub-intro' }, logoBox(p.logo, p.name), h('div', {}, h('h2', { class: 'pub-name', text: p.name }), p.description ? h('p', { class: 'muted small', text: p.description }) : null)),
+        postList(rows)
+      );
+    })
+  );
 }
 
 export function publicationsSection({ publications, site }) {

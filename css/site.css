@@ -383,3 +383,10 @@ button { font: inherit; cursor: pointer; }
 
 .post-thumb-contain { background: #fff; border: 1px solid var(--line); }
 .post-thumb-contain .post-img { object-fit: contain; padding: 14px; }
+
+/* Publications page: publisher block + article list */
+.pub-block { max-width: 760px; margin: 0 auto 56px; }
+.pub-intro { display: flex; gap: 16px; align-items: center; padding-bottom: 14px; border-bottom: 2px solid var(--ink); }
+.pub-name { margin: 0 0 2px; font-family: var(--font-display); font-size: 1.5rem; color: var(--ink); }
+.pub-block .post-list { margin: 0; }
+.pub-block .post-row:first-child { padding-top: 22px; }
