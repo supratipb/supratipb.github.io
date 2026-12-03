@@ -14,7 +14,11 @@ export function profileSection({ profile }) {
     h(
       'div',
       { class: 'profile-grid' },
-      h('div', { class: 'prose' }, (profile.summary || []).map((p) => h('p', { text: p }))),
+      (() => {
+        const paras = (profile.summary || []).map((p) => h('p', { text: p }));
+        const more = expandable(paras, 1, 'of the summary');
+        return h('div', { class: 'prose' }, paras, more ? h('div', { class: 'prose-more' }, more) : null);
+      })(),
       h(
         'dl',
         { class: 'detail-card' },

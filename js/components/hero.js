@@ -32,6 +32,6 @@ export function homeHero({ profile, social }) {
       ),
       photo ? h('figure', { class: 'hero-figure' }, photo) : null
     ),
-    profile.stats?.length ? h('div', { class: 'container hero-stats' }, statList(profile.stats)) : null
+    profile.stats?.length && !profile.highlights?.length ? h('div', { class: 'container hero-stats' }, statList(profile.stats)) : null
   );
 }

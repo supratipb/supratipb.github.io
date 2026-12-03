@@ -107,5 +107,67 @@
     "📷 Photography",
     "🎨 Painting",
     "✍️ Writing"
+  ],
+  "highlights": [
+    {
+      "value": "20+",
+      "label": "Years in enterprise tech",
+      "text": "Healthcare, BFSI, telecom, retail and product engineering"
+    },
+    {
+      "value": "@certifications",
+      "label": "Certifications",
+      "text": "AWS, Google Cloud, Azure, TOGAF, Databricks and more"
+    },
+    {
+      "value": "@publications",
+      "label": "Articles featuring my insights",
+      "text": "DevOps.com, DEVOPSdigest, TechBeacon, The Enterprisers Project"
+    },
+    {
+      "value": "@talks",
+      "label": "Talks and webinars",
+      "text": "Cloud, DevOps, observability and AI, for DevOps Institute and AWS communities"
+    }
+  ],
+  "pillars": [
+    {
+      "title": "Enterprise & solution architecture",
+      "text": "Architecture governance and technical strategy for multi-million-dollar programmes, grounded in TOGAF.",
+      "tags": [
+        "TOGAF",
+        "Governance",
+        "Roadmaps"
+      ]
+    },
+    {
+      "title": "Cloud & application modernisation",
+      "text": "Cloud migration and modern service design with microservices, domain-driven and event-driven architecture.",
+      "tags": [
+        "AWS",
+        "Azure",
+        "GCP",
+        "Microservices"
+      ]
+    },
+    {
+      "title": "Generative & agentic AI",
+      "text": "AI-driven engineering (AI-DLC) and production-ready agentic systems on cloud AI platforms.",
+      "tags": [
+        "AI-DLC",
+        "Agentic AI",
+        "RAG",
+        "Bedrock"
+      ]
+    },
+    {
+      "title": "Healthcare interoperability",
+      "text": "HL7, FHIR and DICOM platforms for healthcare, from architecture design to hands-on delivery.",
+      "tags": [
+        "HL7",
+        "FHIR",
+        "DICOM"
+      ]
+    }
   ]
 }

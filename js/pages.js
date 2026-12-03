@@ -17,8 +17,12 @@ import { speakingSection, speakingGrid } from './components/speaking.js';
 import { communitySection, communityGrid } from './components/community.js';
 import { blogSection, blogBoard } from './components/blog.js';
 import { contactSection } from './components/contact.js';
+import { glanceSection, pillarsSection, voiceSection } from './components/home-blocks.js';
 
 const HOME_SECTIONS = {
+  glance: glanceSection,
+  pillars: pillarsSection,
+  voice: voiceSection,
   profile: profileSection,
   expertise: skillsSection,
   experience: experienceSection,
