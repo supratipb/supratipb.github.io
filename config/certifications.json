@@ -80,7 +80,7 @@
       "issued": "2021-09",
       "expires": null,
       "image": "files/icons/aws_business.png",
-      "url": "https://www.credly.com/earner/earned/badge/a90f4ef2-b040-4fd0-9f70-bfb49ee5e0ef"
+      "url": "https://www.credly.com/badges/a90f4ef2-b040-4fd0-9f70-bfb49ee5e0ef/public_url"
     },
     {
       "name": "AWS Partner: Cloud Economics Accreditation",
@@ -89,7 +89,7 @@
       "issued": "2021-09",
       "expires": null,
       "image": "files/icons/aws-eco.png",
-      "url": "https://www.credly.com/earner/earned/badge/57d0a0e5-fdab-499b-818c-9af00addb789"
+      "url": "https://www.credly.com/badges/57d0a0e5-fdab-499b-818c-9af00addb789/public_url"
     },
     {
       "name": "AWS Certified AI Practitioner Early Adopter",
@@ -508,7 +508,7 @@
       "issued": "2023-06",
       "expires": "2025-06",
       "image": "files/icons/FinOps.png",
-      "url": "https://www.credly.com/earner/earned/badge/87e525f5-2e39-4b22-a354-497a80f2ea3a"
+      "url": "https://www.credly.com/badges/87e525f5-2e39-4b22-a354-497a80f2ea3a/public_url"
     },
     {
       "name": "Salesforce Certified Associate",
