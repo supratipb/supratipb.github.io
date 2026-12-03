@@ -13,9 +13,15 @@
           "highlight": true
         },
         "AI-assisted engineering",
-        "GitHub Copilot",
+        {
+          "label": "GitHub Copilot",
+          "highlight": true
+        },
         "GitLab Duo",
-        "Claude Code",
+        {
+          "label": "Claude Code",
+          "highlight": true
+        },
         "MCP",
         "Context Engineering",
         "AWS Bedrock · Knowledge Bases · Guardrails · Agents · RAG"

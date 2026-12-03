@@ -561,3 +561,11 @@ button { font: inherit; cursor: pointer; }
 .skill-card[hidden] { display: none; }
 .skill-grid + .center { margin-top: 14px; }
 .skill-grid > .skill-card:nth-last-child(1 of :not([hidden])) { border-bottom: 0; }
+
+/* Colour-coded group icons (icon tile only, the rest of the panel stays calm) */
+.tone-0 .skill-icon { background: #e3f1f2; color: #0b6b73; }
+.tone-1 .skill-icon { background: #f7ecd6; color: #a8751f; }
+.tone-2 .skill-icon { background: #e0ecf8; color: #2f6fb5; }
+.tone-3 .skill-icon { background: #ece4f6; color: #7a4fb0; }
+.tone-4 .skill-icon { background: #f8e4e0; color: #c0503e; }
+.tone-5 .skill-icon { background: #dff1e6; color: #2e8b57; }
