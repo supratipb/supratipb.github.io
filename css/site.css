@@ -542,3 +542,17 @@ button { font: inherit; cursor: pointer; }
 .detail-entry + .detail-entry { margin-top: 8px; }
 .detail-entry { position: relative; padding-left: 14px; }
 .detail-entry::before { content: ""; position: absolute; left: 0; top: .6em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+
+/* Capabilities: icon tiles, colour per group, strongest skills first */
+.skill-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 14px; }
+.skill-card { --c: #0b6b73; --c-soft: #dff0ef; border-top: 3px solid var(--c); padding: 14px 16px 16px; }
+.tone-1 { --c: #b9822a; --c-soft: #f7ecd6; }
+.tone-2 { --c: #2f6fb5; --c-soft: #e0ecf8; }
+.tone-3 { --c: #7a4fb0; --c-soft: #ece4f6; }
+.tone-4 { --c: #c0503e; --c-soft: #f8e4e0; }
+.tone-5 { --c: #2e8b57; --c-soft: #dff1e6; }
+.skill-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.skill-head .card-title { margin: 0; }
+.skill-icon { width: 42px; height: 42px; flex-shrink: 0; display: grid; place-items: center; border-radius: 12px; background: var(--c-soft); color: var(--c); }
+.skill-card .chip { background: var(--c-soft); border-color: transparent; color: var(--ink); }
+.skill-card .chip-strong { background: var(--c); color: #fff; border-color: var(--c); font-weight: 650; }

@@ -1,7 +1,23 @@
 import { h } from '../core/dom.js';
-import { section, empty, expandable } from './common.js';
+import { icon } from '../core/icons.js';
+import { section } from './common.js';
 
 const asItem = (s) => (typeof s === 'string' ? { label: s } : s);
+
+// Icon per skill group, picked by name. Override in skills.json with "icon": "<name>" on a group
+// (available: sparkle, layers, cloud, code, layout, database, infinity, users, tool, award, building).
+const ICONS = [
+  [/ai|generative|agentic/i, 'sparkle'],
+  [/architect|pattern/i, 'layers'],
+  [/cloud/i, 'cloud'],
+  [/backend|back-end/i, 'code'],
+  [/frontend|front-end/i, 'layout'],
+  [/data|storage|database/i, 'database'],
+  [/devops|tooling|ci/i, 'infinity'],
+  [/method|process|agile/i, 'users'],
+  [/ide|server|tool/i, 'tool'],
+];
+const pick = (g) => g.icon || ICONS.find(([re]) => re.test(g.name))?.[1] || 'award';
 
 export function skillsSection({ skills }) {
   const groups = skills.groups || [];
@@ -9,15 +25,17 @@ export function skillsSection({ skills }) {
   const grid = h(
     'div',
     { class: 'skill-grid' },
-    groups.map((g) =>
-      h(
+    groups.map((g, i) => {
+      const items = g.items.map(asItem).filter((s) => s?.label);
+      // Highlighted skills first, so the strongest ones are seen at a glance.
+      items.sort((a, b) => Boolean(b.highlight) - Boolean(a.highlight));
+      return h(
         'article',
-        { class: 'card skill-card' },
-        h('h3', { class: 'card-title', text: g.name }),
-        h('ul', { class: 'chip-list' }, g.items.map(asItem).filter((s) => s?.label).map((s) => h('li', { class: `chip${s.highlight ? ' chip-strong' : ''}`, text: s.label })))
-      )
-    )
+        { class: `card skill-card tone-${i % 6}` },
+        h('div', { class: 'skill-head' }, h('span', { class: 'skill-icon' }, icon(pick(g), { size: 22 })), h('h3', { class: 'card-title', text: g.name })),
+        h('ul', { class: 'chip-list' }, items.map((s) => h('li', { class: `chip${s.highlight ? ' chip-strong' : ''}`, text: s.label })))
+      );
+    })
   );
-  const toggle = expandable([...grid.children], 6, 'capabilities');
-  return section({ id: 'expertise', eyebrow: 'Expertise', title: 'Architecture & technology capabilities', tone: 'tinted' }, grid, toggle ? h('div', { class: 'center' }, toggle) : null);
+  return section({ id: 'expertise', eyebrow: 'Expertise', title: 'Architecture & technology capabilities', tone: 'tinted' }, grid);
 }
