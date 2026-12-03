@@ -31,7 +31,6 @@
       "tags": [
         "ai"
       ],
-      "featured": true,
       "alsoIn": [
         "Generative & Agentic AI"
       ]
@@ -127,7 +126,6 @@
       "tags": [
         "ai"
       ],
-      "featured": true,
       "alsoIn": [
         "Generative & Agentic AI"
       ]
@@ -139,7 +137,8 @@
       "issued": "2020-08",
       "expires": null,
       "image": "files/icons/azure-fundamentals-600x600.png",
-      "url": "https://www.youracclaim.com/badges/e6585be0-647a-49d8-bc56-71aed9bec9f9/public_url"
+      "url": "https://www.youracclaim.com/badges/e6585be0-647a-49d8-bc56-71aed9bec9f9/public_url",
+      "featured": true
     },
     {
       "name": "Azure Data Fundamentals",
@@ -163,8 +162,7 @@
       "url": "https://www.credly.com/badges/872db661-a6a7-49b8-8f0f-ee12c9236679",
       "tags": [
         "ai"
-      ],
-      "featured": true
+      ]
     },
     {
       "name": "Security, Compliance & Identity Fundamentals",
@@ -245,8 +243,7 @@
       "issued": "2025-06",
       "expires": "2027-06",
       "image": "files/icons/Snowflake-platform.png",
-      "url": "https://achieve.snowflake.com/46137dcc-de6b-46ba-a65b-fc788c1a7ec6#acc.j36cAe57",
-      "featured": true
+      "url": "https://achieve.snowflake.com/46137dcc-de6b-46ba-a65b-fc788c1a7ec6#acc.j36cAe57"
     },
     {
       "name": "Apache Cassandra 3 Administrator Associate",
@@ -316,8 +313,7 @@
       "group": "DevOps & CI/CD",
       "issued": "2021-08",
       "expires": null,
-      "image": "files/icons/DevOpsLeader.jpg",
-      "featured": true
+      "image": "files/icons/DevOpsLeader.jpg"
     },
     {
       "name": "DevSecOps Foundation (DSOF)",
@@ -334,7 +330,8 @@
       "issued": "2020-09",
       "expires": "2023-06",
       "image": "files/icons/Terraform-Associate-Badge.png",
-      "url": "https://www.credly.com/badges/451d4967-a2e3-4087-865d-693e9e017a35/public_url"
+      "url": "https://www.credly.com/badges/451d4967-a2e3-4087-865d-693e9e017a35/public_url",
+      "featured": true
     },
     {
       "name": "Certified Jenkins Engineer 2021",

@@ -1,7 +1,7 @@
 {
   "_about": "Per-page headings and the order of homepage sections. Available home sections: glance, pillars, voice, profile, expertise, experience, projects, ai, certifications, publications, speaking, blog, community, accolades, contact.",
   "home": {
-    "sections": ["glance", "pillars", "experience", "certifications", "voice", "community", "profile", "expertise", "accolades", "contact"]
+    "sections": ["glance", "pillars", "experience", "certifications", "voice", "community", "expertise", "accolades", "contact"]
   },
   "projects": {
     "eyebrow": "Selected Work", "title": "Projects", "subtitle": "Architecture and technology initiatives",

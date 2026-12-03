@@ -501,3 +501,13 @@ button { font: inherit; cursor: pointer; }
 .mini-link { font-size: .76rem; }
 .mini-link::after { content: ""; position: absolute; inset: 0; }
 @media (max-width: 600px) { .mini-grid { grid-template-columns: 1fr; } }
+
+/* Homepage intro: light, summary + details (replaces the dark hero) */
+.intro { background: var(--surface); border-bottom: 1px solid var(--line); }
+.intro-grid { display: grid; grid-template-columns: 170px minmax(0, 1fr) 320px; gap: 36px; align-items: start; padding-block: 36px; }
+.intro-photo { width: 170px; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 20%; border-radius: 16px; box-shadow: 0 0 0 1px var(--line), 0 0 0 5px rgba(214, 176, 106, .35); background: var(--tint); display: block; }
+.intro-name { font-family: var(--font-display); font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.1; letter-spacing: -.015em; color: var(--ink); margin-bottom: 12px; font-weight: 600; }
+.intro-copy .hero-actions { margin-top: 16px; }
+.intro-details .detail-card { box-shadow: none; background: var(--bg); }
+@media (max-width: 1000px) { .intro-grid { grid-template-columns: 120px minmax(0, 1fr); gap: 22px; } .intro-details { grid-column: 1 / -1; } .intro-photo { width: 120px; } }
+@media (max-width: 600px) { .intro-grid { grid-template-columns: 1fr; padding-block: 24px; } .intro-figure { justify-self: start; } .intro-photo { width: 96px; } }

@@ -2,36 +2,32 @@ import { h } from '../core/dom.js';
 import { icon } from '../core/icons.js';
 import { section, expandable } from './common.js';
 
-export function profileSection({ profile }) {
+export function detailsCard(profile) {
   const details = [
     profile.location && ['pin', 'Location', profile.location],
     profile.company && ['building', 'Current employer', [profile.company, profile.industry].filter(Boolean).join(' · ')],
     ...(profile.education || []).map((e) => ['cap', 'Education', [e.degree, [e.institution, e.detail, e.year].filter(Boolean).join(' · ')]]),
   ].filter(Boolean);
-
-  return section(
-    { id: 'profile', eyebrow: 'Profile', title: 'Professional summary' },
-    h(
-      'div',
-      { class: 'profile-grid' },
-      (() => {
-        const paras = (profile.summary || []).map((p) => h('p', { text: p }));
-        const more = expandable(paras, 1, 'of the summary');
-        return h('div', { class: 'prose' }, paras, more ? h('div', { class: 'prose-more' }, more) : null);
-      })(),
+  return h(
+    'dl',
+    { class: 'detail-card' },
+    details.map(([ic, label, value]) =>
       h(
-        'dl',
-        { class: 'detail-card' },
-        details.map(([ic, label, value]) =>
-          h(
-            'div',
-            { class: 'detail-row' },
-            h('span', { class: 'detail-icon' }, icon(ic)),
-            h('div', {}, h('dt', { text: label }), h('dd', {}, Array.isArray(value) ? [value[0], h('br'), h('span', { class: 'muted', text: value[1] })] : value))
-          )
-        )
+        'div',
+        { class: 'detail-row' },
+        h('span', { class: 'detail-icon' }, icon(ic)),
+        h('div', {}, h('dt', { text: label }), h('dd', {}, Array.isArray(value) ? [value[0], h('br'), h('span', { class: 'muted', text: value[1] })] : value))
       )
     )
+  );
+}
+
+export function profileSection({ profile }) {
+  const paras = (profile.summary || []).map((p) => h('p', { text: p }));
+  const more = expandable(paras, 1, 'of the summary');
+  return section(
+    { id: 'profile', eyebrow: 'Profile', title: 'Professional summary' },
+    h('div', { class: 'profile-grid' }, h('div', { class: 'prose' }, paras, more ? h('div', { class: 'prose-more' }, more) : null), detailsCard(profile))
   );
 }
 
