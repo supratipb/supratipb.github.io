@@ -154,6 +154,9 @@
       "name": "Azure AI Fundamentals",
       "issuer": "Microsoft",
       "group": "Microsoft Azure",
+      "alsoIn": [
+        "Generative & Agentic AI"
+      ],
       "issued": "2021-01",
       "expires": null,
       "image": "files/icons/azure-ai-fundamentals-600x600.png",
