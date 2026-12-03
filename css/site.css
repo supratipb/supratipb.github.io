@@ -316,3 +316,17 @@ button { font: inherit; cursor: pointer; }
 
 /* Certifications filter: the "Showing X of Y" line appears only when the panel is open. */
 .filters:not([open]) .filter-count { display: none; }
+
+/* Blog posts: Medium-style reading list */
+.post-list { max-width: 720px; margin: 0 auto 8px; }
+.post-row { padding: 28px 0; border-bottom: 1px solid var(--line); }
+.post-row:first-child { padding-top: 8px; }
+.post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 0 0 8px; font-size: .85rem; color: var(--muted); }
+.post-source { font-weight: 600; color: var(--text); }
+.post-meta time::before { content: "·"; margin-right: 8px; }
+.post-title { margin: 0 0 6px; font-family: var(--font-display); font-size: clamp(1.25rem, 2.4vw, 1.6rem); line-height: 1.25; font-weight: 700; letter-spacing: -.01em; }
+.post-title a { color: var(--ink); text-decoration: none; }
+.post-title a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.post-summary { margin: 0 0 14px; font-family: var(--font-display); font-size: 1.02rem; line-height: 1.55; color: var(--muted); }
+.post-foot { margin: 0; }
+.post-tag { display: inline-block; padding: 4px 12px; border-radius: 999px; background: var(--tint); color: var(--text); font-size: .8rem; }

@@ -17,14 +17,18 @@ function platformCard(p) {
 }
 
 function postCard(p) {
+  const [source, topic] = String(p.category || '').split(' · ');
   return h(
     'article',
-    { class: 'card post-card' },
-    h('p', { class: 'talk-meta' }, p.category ? h('span', { class: 'pill', text: p.category }) : null, p.date ? h('time', { text: format(p.date, true) }) : null),
-    h('h3', { class: 'card-title' }, link(p.title, p.url, { class: 'article-link' })),
-    p.summary ? h('p', { class: 'muted small', text: p.summary }) : null
+    { class: 'post-row' },
+    h('p', { class: 'post-meta' }, source ? h('span', { class: 'post-source', text: source }) : null, p.date ? h('time', { text: format(p.date, true) }) : null),
+    h('h3', { class: 'post-title' }, link(p.title, p.url)),
+    p.summary ? h('p', { class: 'post-summary', text: p.summary }) : null,
+    topic ? h('p', { class: 'post-foot' }, h('span', { class: 'post-tag', text: topic })) : null
   );
 }
+
+const postList = (items) => h('div', { class: 'post-list' }, items.map(postCard));
 
 export function blogBoard({ blog }) {
   const posts = sortedPosts(blog);
@@ -33,7 +37,7 @@ export function blogBoard({ blog }) {
   return h(
     'div',
     { class: 'container' },
-    posts.length ? [h('h2', { class: 'group-title', text: 'Latest articles' }), h('div', { class: 'card-grid three block-gap' }, posts.map(postCard))] : null,
+    posts.length ? [h('h2', { class: 'group-title', text: 'Latest articles' }), postList(posts)] : null,
     platforms.length ? [posts.length ? h('h2', { class: 'group-title', text: 'Where I write' }) : null, h('div', { class: 'card-grid two' }, platforms.map(platformCard))] : null
   );
 }
@@ -45,6 +49,6 @@ export function blogSection({ blog, site }) {
   const max = site.options?.homeLatestBlogs ?? 3;
   return section(
     { id: 'blog', eyebrow: 'Writing', title: posts.length ? 'Latest articles' : 'Writing', intro: posts.length ? null : 'Articles on cloud, DevOps, architecture and software development.', action: { label: 'Blog', href: 'blog.html' } },
-    posts.length ? h('div', { class: 'card-grid three' }, posts.slice(0, max).map(postCard)) : h('div', { class: 'card-grid two' }, platforms.map(platformCard))
+    posts.length ? postList(posts.slice(0, max)) : h('div', { class: 'card-grid two' }, platforms.map(platformCard))
   );
 }
