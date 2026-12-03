@@ -49,7 +49,7 @@ export function certificationsSection({ certifications, site }) {
   const newest = (x, y) => String(y.issued || '').localeCompare(String(x.issued || ''));
   const picked = all.filter((c) => c.featured).slice(0, max);
   for (const c of all.filter(isAi).sort(newest)) if (picked.length < max && !picked.includes(c)) picked.push(c);
-  const shown = (picked.length ? picked : all.slice(0, max)).sort(newest);
+  const shown = (picked.length ? picked : all.slice(0, max)).sort((x, y) => Boolean(x.homeLast) - Boolean(y.homeLast) || newest(x, y));
   return section(
     { id: 'certifications', eyebrow: 'Credentials', title: 'Certifications', action: { label: `View all ${all.length}`, href: 'cert.html' } },
     h('div', { class: 'mini-grid' }, shown.map(certMini))
