@@ -19,6 +19,25 @@ const ICONS = [
 ];
 const pick = (g) => g.icon || ICONS.find(([re]) => re.test(g.name))?.[1] || 'award';
 
+const SHOW = 5; // chips visible per group before the "+N" toggle
+
+function chipList(items) {
+  const chips = items.map((s) => h('li', { class: `chip${s.highlight ? ' chip-strong' : ''}`, text: s.label }));
+  const rest = chips.slice(SHOW);
+  const list = h('ul', { class: 'chip-list' }, chips);
+  if (rest.length < 2) return list;
+  rest.forEach((c) => (c.hidden = true));
+  const btn = h('button', { class: 'chip chip-more', type: 'button', 'aria-expanded': 'false' }, `+${rest.length}`);
+  btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    rest.forEach((c) => (c.hidden = !open));
+    btn.setAttribute('aria-expanded', String(open));
+    btn.textContent = open ? 'less' : `+${rest.length}`;
+  });
+  list.append(h('li', {}, btn));
+  return list;
+}
+
 export function skillsSection({ skills }) {
   const groups = skills.groups || [];
   if (!groups.length) return null;
@@ -33,7 +52,7 @@ export function skillsSection({ skills }) {
         'article',
         { class: `card skill-card tone-${i % 6}` },
         h('div', { class: 'skill-head' }, h('span', { class: 'skill-icon' }, icon(pick(g), { size: 22 })), h('h3', { class: 'card-title', text: g.name })),
-        h('ul', { class: 'chip-list' }, items.map((s) => h('li', { class: `chip${s.highlight ? ' chip-strong' : ''}`, text: s.label })))
+        chipList(items)
       );
     })
   );
