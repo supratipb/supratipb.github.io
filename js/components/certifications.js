@@ -11,27 +11,19 @@ function dateLine(cert, showExpired) {
   return parts.join(' · ');
 }
 
-function status(cert, showExpired) {
-  if (cert.expires === null) return { cls: 'ok', text: 'No expiry' };
-  if (cert.expires) return isPast(cert.expires) && showExpired ? { cls: 'expired', text: `Expired ${format(cert.expires)}` } : { cls: isPast(cert.expires) ? 'lapsed' : 'ok', text: `Valid till ${format(cert.expires)}` };
-  return null;
-}
-
-export function certCard(cert, { showExpired = false, showGroup = false, featured = false } = {}) {
-  const badge = img(cert.image, `${cert.name} badge`, { class: 'cert-badge', height: 128 });
-  const st = status(cert, showExpired);
-  const expired = st?.cls === 'expired';
+export function certCard(cert, { showExpired = false } = {}) {
+  const badge = img(cert.image, `${cert.name} badge`, { class: 'cert-badge', width: 88, height: 88 });
+  const expired = showExpired && cert.expires && isPast(cert.expires);
   return h(
     'article',
-    { class: `cert-tile${expired ? ' is-expired' : ''}${featured ? ' is-featured' : ''}${cert.url ? ' has-link' : ''}` },
-    h('div', { class: 'cert-art' }, h('div', { class: 'cert-badge-wrap' }, badge), showGroup && cert.group ? h('span', { class: 'cert-group-tag', text: cert.group }) : null),
+    { class: `card cert-card${expired ? ' is-expired' : ''}` },
+    h('div', { class: 'cert-badge-wrap' }, badge),
     h(
       'div',
       { class: 'cert-body' },
-      h('p', { class: 'cert-issuer', text: cert.issuer }),
       h('h3', { class: 'cert-name', text: cert.name }),
-      h('p', { class: 'cert-chips' }, cert.issued ? h('span', { class: 'chip', text: `Issued ${format(cert.issued)}` }) : null, st ? h('span', { class: `chip chip-${st.cls}`, text: st.text }) : null),
-      cert.url ? link('View credential', cert.url, { class: 'text-link cert-link', newTab: true }, ' ', icon('external', { size: 14 })) : null
+      h('p', { class: 'cert-meta' }, h('span', { text: cert.issuer }), dateLine(cert, showExpired) ? [' · ', dateLine(cert, showExpired)] : null),
+      cert.url ? link('View credential', cert.url, { class: 'text-link', newTab: true }, ' ', icon('external', { size: 14 })) : null
     )
   );
 }
