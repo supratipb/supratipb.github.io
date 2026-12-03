@@ -1,0 +1,22 @@
+{
+  "siteName": "Supratip Banerjee",
+  "siteUrl": "https://supratipb.github.io/",
+  "language": "en",
+  "favicon": "files/icons/title_icon.png",
+  "defaultDescription": "Principal Architect · Cloud, healthcare technology and application modernisation. Experience, certifications, publications, talks and community work of Supratip Banerjee.",
+  "socialImage": "assets/images/profile.jpg",
+  "footerNote": "",
+  "options": {
+    "showExpiredBadge": false,
+    "homeLatestTalks": 3,
+    "homeLatestBlogs": 3,
+    "homePublishers": 4,
+    "homeFeaturedCertifications": 8,
+    "homeAiItems": 8
+  },
+  "analytics": {
+    "_note": "The old cert.html loaded Universal Analytics (UA-175660554-1), which Google shut down in 2023, so it no longer records anything. It is NOT loaded. To use Google Analytics 4, set enabled to true and put your G-XXXXXXXX id in measurementId.",
+    "enabled": false,
+    "measurementId": ""
+  }
+}

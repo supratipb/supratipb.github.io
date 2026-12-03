@@ -1,0 +1,136 @@
+{
+  "_about": "Skill groups. Each skill is a plain string, or {\"label\": \"...\", \"highlight\": true} to emphasise it.",
+  "groups": [
+    {
+      "name": "Generative & Agentic AI",
+      "items": [
+        {
+          "label": "Agentic AI",
+          "highlight": true
+        },
+        {
+          "label": "AI-DLC",
+          "highlight": true
+        },
+        "AI-assisted engineering",
+        "GitHub Copilot",
+        "GitLab Duo",
+        "Claude Code",
+        "MCP",
+        "Context Engineering",
+        "AWS Bedrock · Knowledge Bases · Guardrails · Agents · RAG"
+      ]
+    },
+    {
+      "name": "Architecture & Patterns",
+      "items": [
+        {
+          "label": "Microservices",
+          "highlight": true
+        },
+        {
+          "label": "Domain-Driven Design",
+          "highlight": true
+        },
+        {
+          "label": "Event-Driven Architecture",
+          "highlight": true
+        },
+        {
+          "label": "TOGAF",
+          "highlight": true
+        },
+        "REST API",
+        "Cloud Native",
+        "Serverless",
+        "SOA",
+        "HL7 / FHIR / DICOM"
+      ]
+    },
+    {
+      "name": "Cloud",
+      "items": [
+        {
+          "label": "AWS",
+          "highlight": true
+        },
+        "ECS · EC2 · Lambda",
+        "RDS · DynamoDB · Aurora",
+        "SNS · SQS · API Gateway",
+        "VPC · IAM · Cognito",
+        "CloudFront · S3",
+        "Azure",
+        "GCP"
+      ]
+    },
+    {
+      "name": "Backend",
+      "items": [
+        {
+          "label": "Java · Spring Boot",
+          "highlight": true
+        },
+        "J2EE · Hibernate",
+        "TypeScript · Node.js",
+        "Python · Django",
+        "GraphQL"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "items": [
+        {
+          "label": "ReactJS · Next.js",
+          "highlight": true
+        },
+        "AngularJS",
+        "HTML · CSS · JavaScript"
+      ]
+    },
+    {
+      "name": "Data & Storage",
+      "items": [
+        "Oracle · PostgreSQL · MySQL",
+        "MongoDB · Cassandra · Redis",
+        "DynamoDB · DB2 · SQL Server",
+        "Amazon S3"
+      ]
+    },
+    {
+      "name": "DevOps & Tooling",
+      "items": [
+        {
+          "label": "Terraform",
+          "highlight": true
+        },
+        "Jenkins · GitLab · GitHub",
+        "Docker · ECS",
+        "ELK · Dynatrace · CloudWatch",
+        "Hashicorp Vault",
+        "Maven",
+        "Apache Kafka"
+      ]
+    },
+    {
+      "name": "Methodologies",
+      "items": [
+        "Agile · Scrum",
+        "DOJO Culture",
+        "DevSecOps",
+        "NIST · OWASP",
+        "Program Management"
+      ]
+    },
+    {
+      "name": "IDEs & Servers",
+      "items": [
+        "Eclipse",
+        "IntelliJ",
+        "Visual Studio Code",
+        "WebLogic",
+        "Tomcat",
+        "WebSphere"
+      ]
+    }
+  ]
+}

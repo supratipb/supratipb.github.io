@@ -1,0 +1,14 @@
+{
+  "_about": "'platforms' = places you blog (shown on the Blog page). 'posts' = individual articles (optional; newest first by 'date', YYYY-MM-DD or YYYY-MM). Posts appear on the Blog page and the homepage automatically.",
+  "platforms": [
+    { "name": "Dev.to", "logo": "files/blog_icons/dev_to.png", "since": "2020-06",
+      "title": "AWS Community Builder Activity", "category": "AWS Community",
+      "description": "The AWS Community Builders program offers technical resources, mentorship, and networking opportunities to AWS enthusiasts and emerging thought leaders who are passionate about sharing knowledge and connecting with the technical community.",
+      "url": "https://dev.to/supratipb" },
+    { "name": "Medium", "logo": "files/blog_icons/medium.png", "since": "2019",
+      "title": "Medium", "category": "Tech Writing",
+      "description": "I keep learning about technology, tools, and platforms and writing about my experiences. Find blogs on topics like Cloud, DevOps, Design, Architecture, Software Development and more.",
+      "url": "https://supratip-banerjee.medium.com/" }
+  ],
+  "posts": []
+}

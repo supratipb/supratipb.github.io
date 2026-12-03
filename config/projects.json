@@ -1,0 +1,4 @@
+{
+  "_about": "Projects & initiatives. Currently empty: no project descriptions existed on the old site, and none have been invented. Add items here (see README for the schema and config/examples/projects.example.json). The Projects menu item and homepage section appear automatically once there is at least one item.",
+  "items": []
+}

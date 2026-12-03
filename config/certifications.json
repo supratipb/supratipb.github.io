@@ -1,0 +1,738 @@
+{
+  "_about": "Certifications. Add a new object to 'items'. 'group' controls the section & filter. 'expires': null = does not expire; omit = not stated. Dates are YYYY-MM. See README. 'collapsedGroups' lists groups that start closed on the Certifications page (click to open). 'alsoIn': [\"Group\"] repeats a certification inside another group without changing the total count.",
+  "items": [
+    {
+      "name": "TOGAF® 9 Enterprise Architect",
+      "issuer": "The Open Group",
+      "group": "Enterprise Architecture",
+      "issued": "2022-07",
+      "expires": null,
+      "image": "files/icons/badge-togaf9-certified.png",
+      "url": "https://www.credly.com/badges/f1764332-112d-4f16-8c98-4be421d226bd/public_url",
+      "featured": true
+    },
+    {
+      "name": "TOGAF® Standard, Version 9.2",
+      "issuer": "The Open Group",
+      "group": "Enterprise Architecture",
+      "issued": "2022-07",
+      "expires": null,
+      "image": "files/icons/badge-togaf-92.png",
+      "url": "https://www.credly.com/badges/4b0d336c-4d2f-4d37-93f0-901625b61220/public_url"
+    },
+    {
+      "name": "AWS Certified AI Practitioner",
+      "issuer": "AWS",
+      "group": "AWS",
+      "issued": "2024-10",
+      "expires": "2027-10",
+      "image": "files/icons/AWS-AI.png",
+      "url": "https://www.credly.com/badges/c25d90f9-f6d4-453d-84b1-312b0d201ccb/public_url",
+      "tags": [
+        "ai"
+      ],
+      "featured": true,
+      "alsoIn": [
+        "Generative & Agentic AI"
+      ]
+    },
+    {
+      "name": "AWS Solution Architect Associate",
+      "issuer": "AWS",
+      "group": "AWS",
+      "issued": "2021-07",
+      "expires": "2024-07",
+      "image": "files/icons/AWS-SAA.png",
+      "url": "https://www.credly.com/badges/b4375235-f129-4890-9c0c-b09c08839ea4/public_url",
+      "featured": true
+    },
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "issuer": "AWS",
+      "group": "AWS",
+      "issued": "2021-12",
+      "expires": "2024-12",
+      "image": "files/icons/AWS-CCP.png",
+      "url": "https://www.credly.com/badges/e8d7f4d4-dd72-45f3-a681-f335eac40e01/public_url"
+    },
+    {
+      "name": "AWS Well-Architected Proficient",
+      "issuer": "AWS",
+      "group": "AWS",
+      "issued": "2021-06",
+      "expires": null,
+      "image": "files/icons/WellArch-Proficient.png",
+      "url": "https://www.credly.com/badges/8556a3c4-154c-4ee5-b945-b324c62085be/public_url"
+    },
+    {
+      "name": "AWS Partner: Accreditation (Technical)",
+      "issuer": "AWS",
+      "group": "AWS",
+      "issued": "2021-08",
+      "expires": null,
+      "image": "files/icons/aws-tech.png",
+      "url": "https://www.credly.com/badges/6c1dd820-81ef-4b50-87d5-953350f7d5e5"
+    },
+    {
+      "name": "AWS Partner: Accreditation (Business)",
+      "issuer": "AWS",
+      "group": "AWS",
+      "issued": "2021-09",
+      "expires": null,
+      "image": "files/icons/aws_business.png",
+      "url": "https://www.credly.com/earner/earned/badge/a90f4ef2-b040-4fd0-9f70-bfb49ee5e0ef"
+    },
+    {
+      "name": "AWS Partner: Cloud Economics Accreditation",
+      "issuer": "AWS",
+      "group": "AWS",
+      "issued": "2021-09",
+      "expires": null,
+      "image": "files/icons/aws-eco.png",
+      "url": "https://www.credly.com/earner/earned/badge/57d0a0e5-fdab-499b-818c-9af00addb789"
+    },
+    {
+      "name": "AWS Certified AI Practitioner Early Adopter",
+      "issuer": "AWS",
+      "group": "AWS",
+      "issued": "2024-10",
+      "expires": null,
+      "image": "files/icons/AWS-AI-EarlyAdopter.png",
+      "url": "https://www.credly.com/badges/c242c26e-485b-424d-8e50-e434162aa5fa/public_url",
+      "tags": [
+        "ai"
+      ],
+      "alsoIn": [
+        "Generative & Agentic AI"
+      ]
+    },
+    {
+      "name": "Cloud Digital Leader Certification",
+      "issuer": "Google Cloud",
+      "group": "Google Cloud",
+      "issued": "2025-08",
+      "expires": "2028-08",
+      "image": "files/icons/GCP-1.png",
+      "url": "https://www.credly.com/badges/a7252afd-5c4a-4453-a5bd-bfdf3b3d029f/public_url",
+      "featured": true
+    },
+    {
+      "name": "Generative AI Leader Certification",
+      "issuer": "Google Cloud",
+      "group": "Google Cloud",
+      "issued": "2025-09",
+      "expires": "2028-09",
+      "image": "files/icons/GCP-2.png",
+      "url": "https://www.credly.com/badges/e71ea2f8-2547-45b3-b65a-51e35a32581b",
+      "tags": [
+        "ai"
+      ],
+      "featured": true,
+      "alsoIn": [
+        "Generative & Agentic AI"
+      ]
+    },
+    {
+      "name": "Azure Fundamentals",
+      "issuer": "Microsoft",
+      "group": "Microsoft Azure",
+      "issued": "2020-08",
+      "expires": null,
+      "image": "files/icons/azure-fundamentals-600x600.png",
+      "url": "https://www.youracclaim.com/badges/e6585be0-647a-49d8-bc56-71aed9bec9f9/public_url"
+    },
+    {
+      "name": "Azure Data Fundamentals",
+      "issuer": "Microsoft",
+      "group": "Microsoft Azure",
+      "issued": "2020-08",
+      "expires": null,
+      "image": "files/icons/azure-data-fundamentals-600x600.png",
+      "url": "https://www.youracclaim.com/badges/67b1e427-f95a-47b1-a8e7-87347dea6a30/public_url"
+    },
+    {
+      "name": "Azure AI Fundamentals",
+      "issuer": "Microsoft",
+      "group": "Microsoft Azure",
+      "issued": "2021-01",
+      "expires": null,
+      "image": "files/icons/azure-ai-fundamentals-600x600.png",
+      "url": "https://www.credly.com/badges/872db661-a6a7-49b8-8f0f-ee12c9236679",
+      "tags": [
+        "ai"
+      ],
+      "featured": true
+    },
+    {
+      "name": "Security, Compliance & Identity Fundamentals",
+      "issuer": "Microsoft",
+      "group": "Microsoft Azure",
+      "issued": "2021-08",
+      "expires": null,
+      "image": "files/icons/sc-900.png",
+      "url": "https://www.credly.com/badges/6b16e2ae-c4d6-4407-aef1-10ab078755ec/public_url"
+    },
+    {
+      "name": "Power Platform Fundamentals",
+      "issuer": "Microsoft",
+      "group": "Microsoft Azure",
+      "issued": "2021-08",
+      "expires": null,
+      "image": "files/icons/pl-900.png",
+      "url": "https://www.credly.com/badges/30c4a7bd-c053-4768-8d59-e6aedbf9748b/public_url"
+    },
+    {
+      "name": "Cloud Foundation",
+      "issuer": "Oracle",
+      "group": "Oracle Cloud",
+      "issued": "2020-09",
+      "expires": "2022-02",
+      "image": "files/icons/03_Oracle_Cloud_Infrastructure_Foundations_Associate.png",
+      "url": "https://www.youracclaim.com/badges/7f321214-523d-4d34-899b-f417f16be906"
+    },
+    {
+      "name": "Cloud Developer",
+      "issuer": "Oracle",
+      "group": "Oracle Cloud",
+      "issued": "2020-07",
+      "expires": "2022-01",
+      "image": "files/icons/03_Oracle-Cloud_Infrastructure_Developer_Associate.png",
+      "url": "https://www.youracclaim.com/badges/ece4eade-75c4-4a79-bc59-f8a65e5c4800"
+    },
+    {
+      "name": "Cloud Operations",
+      "issuer": "Oracle",
+      "group": "Oracle Cloud",
+      "issued": "2020-08",
+      "expires": "2022-02",
+      "image": "files/icons/09_Associate_OCI_Cloud_Operations_2019.png",
+      "url": "https://www.youracclaim.com/badges/e8651951-21ac-40a1-bafb-e8392d80a8cb"
+    },
+    {
+      "name": "Cloud Architect Associate",
+      "issuer": "Oracle",
+      "group": "Oracle Cloud",
+      "issued": "2020-08",
+      "expires": "2022-08",
+      "image": "files/icons/08_Associate_OCI_Architect_2019.png",
+      "url": "https://www.youracclaim.com/badges/90efd3c3-0464-4467-a087-53d0139e6f5b"
+    },
+    {
+      "name": "Autonomous Database Specialist",
+      "issuer": "Oracle",
+      "group": "Oracle Cloud",
+      "issued": "2020-08",
+      "expires": "2022-02",
+      "image": "files/icons/Oracle-Certification-badge_OC-Specialist.png",
+      "url": "https://www.youracclaim.com/badges/b2242261-db23-401e-8776-1fe04fdf2d33"
+    },
+    {
+      "name": "Cloud Architect Professional",
+      "issuer": "Oracle",
+      "group": "Oracle Cloud",
+      "issued": "2020-08",
+      "expires": "2022-02",
+      "image": "files/icons/11_OCI_Architect_Professional_2019.png",
+      "url": "https://www.youracclaim.com/badges/587c93e4-7229-43bc-a71d-a22ae8548859"
+    },
+    {
+      "name": "SnowPro Associate: Platform Certification",
+      "issuer": "Snowflake",
+      "group": "Data & Databases",
+      "issued": "2025-06",
+      "expires": "2027-06",
+      "image": "files/icons/Snowflake-platform.png",
+      "url": "https://achieve.snowflake.com/46137dcc-de6b-46ba-a65b-fc788c1a7ec6#acc.j36cAe57",
+      "featured": true
+    },
+    {
+      "name": "Apache Cassandra 3 Administrator Associate",
+      "issuer": "Datastax",
+      "group": "Data & Databases",
+      "issued": "2020-12",
+      "expires": null,
+      "image": "files/icons/Cassandra Admin Certification Badge 1_0.png",
+      "url": "https://certification.mettl.com/datastax/applicant/result/download-certificate?key=QnJmoboWskcL4U1NjxgiSg%3D%3D"
+    },
+    {
+      "name": "Apache Kafka Fundamentals Accreditation",
+      "issuer": "Confluent",
+      "group": "Data & Databases",
+      "issued": "2021-09",
+      "expires": null,
+      "image": "files/icons/kafka.png",
+      "url": "https://www.credential.net/686b43cc-211b-43e3-a1ce-e06cdfc5951e"
+    },
+    {
+      "name": "CompTIA Data+",
+      "issuer": "CompTIA",
+      "group": "Data & Databases",
+      "issued": "2021-06",
+      "expires": "2024-06",
+      "image": "files/icons/comptia_data.png",
+      "url": "https://www.credly.com/badges/ba149d77-4a96-479e-80af-204a3aa08a41/public_url"
+    },
+    {
+      "name": "Database Associate",
+      "issuer": "Exasol",
+      "group": "Data & Databases",
+      "issued": "2020-07",
+      "expires": null,
+      "image": "files/icons/exasol.png",
+      "url": "https://cmkr.co/pdf/downloads/?certificate_id=39859&sid=45392436&nrg_id=714206&test_id=1178459&aid=5587741&utype=SD&cert_token=868955b8ec8e3aefcde1fb96b5581d6a&tprtoken=3T9M"
+    },
+    {
+      "name": "Certified Professional",
+      "issuer": "ArangoDB",
+      "group": "Data & Databases",
+      "issued": "2020-09",
+      "expires": null,
+      "image": "files/icons/arangodb.jpg",
+      "url": "https://cmkr.co/pdf/downloads/?certificate_id=41174&sid=46974200&nrg_id=737496&test_id=1207231&aid=7122326&utype=SD&cert_token=f478c0b2a3e05444ebd39d299d2d4310&tprtoken=7N9J"
+    },
+    {
+      "name": "YugabyteDB Associate",
+      "issuer": "YugabyteDB",
+      "group": "Data & Databases",
+      "issued": "2020-10",
+      "expires": null,
+      "image": "files/icons/YB-Fundamentals-Badge.png"
+    },
+    {
+      "name": "Oracle Certified Java Programmer (OCJP) 6",
+      "issuer": "Oracle",
+      "group": "Data & Databases",
+      "issued": "2009-12",
+      "expires": null,
+      "image": "files/icons/OCJP.png",
+      "url": "https://drive.google.com/file/d/1kmlKsWpPTNAPJT8bBu45OnDkp2OCyh-p/view?usp=sharing"
+    },
+    {
+      "name": "DevOps Leader (DOL)®",
+      "issuer": "DevOps Institute",
+      "group": "DevOps & CI/CD",
+      "issued": "2021-08",
+      "expires": null,
+      "image": "files/icons/DevOpsLeader.jpg",
+      "featured": true
+    },
+    {
+      "name": "DevSecOps Foundation (DSOF)",
+      "issuer": "DevOps Institute",
+      "group": "DevOps & CI/CD",
+      "issued": "2021-06",
+      "expires": null,
+      "image": "files/icons/DevOps_DevSecOpsFoundation.JPG"
+    },
+    {
+      "name": "Terraform Associate",
+      "issuer": "HashiCorp",
+      "group": "DevOps & CI/CD",
+      "issued": "2020-09",
+      "expires": "2023-06",
+      "image": "files/icons/Terraform-Associate-Badge.png",
+      "url": "https://www.credly.com/badges/451d4967-a2e3-4087-865d-693e9e017a35/public_url"
+    },
+    {
+      "name": "Certified Jenkins Engineer 2021",
+      "issuer": "CloudBees",
+      "group": "DevOps & CI/CD",
+      "issued": "2021-02",
+      "expires": null,
+      "image": "files/icons/cje.PNG",
+      "url": "https://certificates.cloudbees.com/503c24b0-9a50-4972-af83-7c519cebfea3"
+    },
+    {
+      "name": "GitLab Certified Associate",
+      "issuer": "GitLab",
+      "group": "DevOps & CI/CD",
+      "issued": "2021-06",
+      "expires": null,
+      "image": "files/icons/gitlab_associate.png",
+      "url": "https://www.credly.com/badges/dec94619-263d-4ca3-9434-c4d79f4dee3a/public_url"
+    },
+    {
+      "name": "GitOps Fundamentals",
+      "issuer": "Linux Foundation",
+      "group": "DevOps & CI/CD",
+      "issued": "2021-06",
+      "expires": null,
+      "image": "files/icons/gitops.png",
+      "url": "https://www.credly.com/badges/9c08af05-3852-46f6-b110-5db91ea7a88d"
+    },
+    {
+      "name": "DevOps Associate",
+      "issuer": "Juniper Networks",
+      "group": "DevOps & CI/CD",
+      "issued": "2020-06",
+      "expires": "2023-06",
+      "image": "files/icons/JNCIA-DevOps.png",
+      "url": "https://www.youracclaim.com/badges/9bad42a9-84e6-45fc-8387-17fec8e83319/linked_in_profile"
+    },
+    {
+      "name": "Advanced RPA Professional",
+      "issuer": "Automation Anywhere",
+      "group": "DevOps & CI/CD",
+      "issued": "2020-05",
+      "expires": null,
+      "image": "files/icons/automation_anywhere.jpg",
+      "url": "https://certificates.automationanywhere.com/f3342ae4-c46f-45e9-ab27-b7d16c2ec7f2#gs.9gccno"
+    },
+    {
+      "name": "Chaos Engineering Practitioner",
+      "issuer": "Gremlin",
+      "group": "DevOps & CI/CD",
+      "issued": "2021-06",
+      "expires": null,
+      "image": "files/icons/gremlin.png",
+      "url": "https://www.credential.net/8a7fff18-19f0-4f8f-8712-aad05a2a344f"
+    },
+    {
+      "name": "Certified Trustee",
+      "issuer": "CyberArk",
+      "group": "Security & Networking",
+      "issued": "2020-06",
+      "expires": null,
+      "image": "files/icons/cyberarka.png",
+      "url": "https://training.cyberark.com/award/certification/4500de5e-d34c-382f-8f9d-d3594919f1da/view"
+    },
+    {
+      "name": "Network Security Associate 1",
+      "issuer": "Fortinet",
+      "group": "Security & Networking",
+      "issued": "2020-06",
+      "expires": "2022-06",
+      "image": "files/icons/nse_1.png",
+      "url": "https://training.fortinet.com/mod/customcert/verify_certificate.php?contextid=251439&code=Vdt1TIndTw&qrcode=1"
+    },
+    {
+      "name": "Network Security Associate 2",
+      "issuer": "Fortinet",
+      "group": "Security & Networking",
+      "issued": "2020-06",
+      "expires": "2022-06",
+      "image": "files/icons/nse_2.png",
+      "url": "https://training.fortinet.com/mod/customcert/verify_certificate.php?contextid=251440&code=Un8VFOcEmS&qrcode=1"
+    },
+    {
+      "name": "Istio Foundation",
+      "issuer": "Solo",
+      "group": "Security & Networking",
+      "issued": "2021-06",
+      "expires": "2023-06",
+      "image": "files/icons/istio.png",
+      "url": "https://www.credly.com/badges/1931adc8-47aa-4d85-be43-9d643612745f"
+    },
+    {
+      "name": "Istio Essentials",
+      "issuer": "Solo",
+      "group": "Security & Networking",
+      "issued": "2021-07",
+      "expires": "2023-07",
+      "image": "files/icons/istio_essential.png",
+      "url": "https://www.credly.com/badges/60f52683-2594-4bb5-9d91-9b8e37f1658f"
+    },
+    {
+      "name": "Multicloud Engineer",
+      "issuer": "Aviatrix",
+      "group": "Security & Networking",
+      "issued": "2020-06",
+      "expires": "2023-06",
+      "image": "files/icons/aceAssociatetBadgeArtboard_1.png",
+      "url": "https://www.youracclaim.com/badges/967d8152-f178-4092-acd6-d44f025618f9/public_url"
+    },
+    {
+      "name": "Fundamentals for eBPF",
+      "issuer": "Solo.io",
+      "group": "Security & Networking",
+      "issued": "2022-10",
+      "expires": "2024-10",
+      "image": "files/icons/solo-ebpf.png",
+      "url": "https://www.credly.com/badges/3ef65005-94e0-421a-9f3d-7ba873b7abea/public_url"
+    },
+    {
+      "name": "Cloud Computing",
+      "issuer": "Alibaba Cloud",
+      "group": "Other Cloud Providers",
+      "issued": "2020-06",
+      "expires": "2022-06",
+      "image": "files/icons/img_a0b579ad84e95418d2fc0167d2f01993.png"
+    },
+    {
+      "name": "Cloud Security",
+      "issuer": "Alibaba Cloud",
+      "group": "Other Cloud Providers",
+      "issued": "2020-06",
+      "expires": "2022-06",
+      "image": "files/icons/img_96d13068d8b68fe04e89fc346642159a.png"
+    },
+    {
+      "name": "Cloud Native",
+      "issuer": "Alibaba Cloud",
+      "group": "Other Cloud Providers",
+      "issued": "2020-07",
+      "expires": "2022-07",
+      "image": "files/icons/img_58934741f4840d2b9c8705375bdb7360.png"
+    },
+    {
+      "name": "Cloud AI Associate",
+      "issuer": "Huawei",
+      "group": "Other Cloud Providers",
+      "issued": "2020-08",
+      "expires": "2023-08",
+      "image": "files/icons/HCIE-Intelligent_Computing_Badge.png",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Cloud Service Associate",
+      "issuer": "Huawei",
+      "group": "Other Cloud Providers",
+      "issued": "2020-08",
+      "expires": "2023-08",
+      "image": "files/icons/Huawei_Badge_Visuals1009-_-09.png"
+    },
+    {
+      "name": "Cloud Computing Associate",
+      "issuer": "Huawei",
+      "group": "Other Cloud Providers",
+      "issued": "2020-10",
+      "expires": "2023-10",
+      "image": "files/icons/Huawei_Badge_Visuals1009-03.png"
+    },
+    {
+      "name": "FinOps Certified Practitioner",
+      "issuer": "The Linux Foundation",
+      "group": "Finance & Business",
+      "issued": "2023-06",
+      "expires": "2025-06",
+      "image": "files/icons/FinOps.png",
+      "url": "https://www.credly.com/earner/earned/badge/87e525f5-2e39-4b22-a354-497a80f2ea3a"
+    },
+    {
+      "name": "Salesforce Certified Associate",
+      "issuer": "Salesforce",
+      "group": "Finance & Business",
+      "issued": "2023-06",
+      "expires": null,
+      "image": "files/icons/salesforce.png",
+      "url": "https://trailblazer.me/id/supratipbanerjee"
+    },
+    {
+      "name": "Incident Responder",
+      "issuer": "PagerDuty",
+      "group": "Observability & SRE",
+      "issued": "2020-09",
+      "expires": null,
+      "image": "files/icons/pd_1.png",
+      "url": "https://verify.skilljar.com/c/hjumnnopgkig"
+    },
+    {
+      "name": "Foundational Practitioner",
+      "issuer": "PagerDuty",
+      "group": "Observability & SRE",
+      "issued": "2020-09",
+      "expires": null,
+      "image": "files/icons/pd_2.png",
+      "url": "https://www.credly.com/badges/2c65fc49-28bf-4332-98da-3fe82b30dd21/public_url"
+    },
+    {
+      "name": "PagerDuty API Certification",
+      "issuer": "PagerDuty",
+      "group": "Observability & SRE",
+      "issued": "2021-09",
+      "expires": null,
+      "image": "files/icons/PagerDutyAPISpecialtyBadge.png",
+      "url": "https://www.credly.com/badges/43ab2792-1749-461d-bbe5-f64b17d24e6f"
+    },
+    {
+      "name": "Google Analytics for Beginners",
+      "issuer": "Google",
+      "group": "Observability & SRE",
+      "issued": "2020-08",
+      "expires": "2023-08",
+      "image": "files/icons/google analytics.png",
+      "url": "https://analytics.google.com/analytics/academy/certificate/GZmRTLxSTSOQuSi8GEOddQ"
+    },
+    {
+      "name": "Incident Management Certification",
+      "issuer": "PagerDuty",
+      "group": "Observability & SRE",
+      "issued": "2021-04",
+      "expires": null,
+      "image": "files/icons/pagerduty-incident-mgmt.png",
+      "url": "https://www.credly.com/badges/48a764d1-2193-40ca-88c8-3832605f35ce/public_url"
+    },
+    {
+      "name": "Principles of Reactive Architecture",
+      "issuer": "IBM",
+      "group": "Architecture & APIs",
+      "issued": "2021-08",
+      "expires": null,
+      "image": "files/icons/ibm.png",
+      "url": "https://www.credly.com/badges/52a2ece5-e048-4e3f-bf1f-4480a20a8aff"
+    },
+    {
+      "name": "API Designer",
+      "issuer": "API Academy",
+      "group": "Architecture & APIs",
+      "issued": "2020-08",
+      "expires": null,
+      "image": "files/icons/Badge-Designer.png"
+    },
+    {
+      "name": "API Security Architect",
+      "issuer": "API Academy",
+      "group": "Architecture & APIs",
+      "issued": "2020-09",
+      "expires": null,
+      "image": "files/icons/Badge-SecArch.png"
+    },
+    {
+      "name": "API Security Fundamentals '25",
+      "issuer": "APIsec University",
+      "group": "Architecture & APIs",
+      "issued": "2025-04",
+      "image": "files/icons/APIsec-Fundamentals-25.png",
+      "url": "https://www.credly.com/badges/b0fe5f4d-309e-4489-ad30-d8ac6b981f35/public_url"
+    },
+    {
+      "name": "Kanban Associate",
+      "issuer": "International Scrum Institute",
+      "group": "Agile & Project Management",
+      "issued": "2020-08",
+      "expires": null,
+      "image": "files/icons/KANASC.png",
+      "url": "https://www.scrum-institute.org/badges/56364437283016"
+    },
+    {
+      "name": "Scrum Associate",
+      "issuer": "International Scrum Institute",
+      "group": "Agile & Project Management",
+      "issued": "2020-08",
+      "expires": null,
+      "image": "files/icons/SAAC.png",
+      "url": "https://www.scrum-institute.org/badges/47203799339942"
+    },
+    {
+      "name": "Scrum Foundation",
+      "issuer": "CertiProf",
+      "group": "Agile & Project Management",
+      "issued": "2020-08",
+      "expires": null,
+      "image": "files/icons/CertiProf-Badge-SFPC.png",
+      "url": "https://www.youracclaim.com/badges/eabe61d3-d91f-4486-8558-428aff232878"
+    },
+    {
+      "name": "Kanban Foundation KIKF™",
+      "issuer": "CertiProf",
+      "group": "Agile & Project Management",
+      "issued": "2020-11",
+      "expires": "2022-11",
+      "image": "files/icons/kikf.png",
+      "url": "https://www.credly.com/badges/1db7e4de-5ed5-45e0-aa0e-dfb70799f11e"
+    },
+    {
+      "name": "Jira Fundamental Certified",
+      "issuer": "Atlassian",
+      "group": "Agile & Project Management",
+      "issued": "2020-07",
+      "expires": null,
+      "image": "files/icons/jira.png",
+      "url": "https://university.atlassian.com/student/award/3aTu8i1AiqAeJDtxcpQV5WXz"
+    },
+    {
+      "name": "IT Fundamentals (ITF+) Certification",
+      "issuer": "CompTIA",
+      "group": "IT Fundamentals",
+      "issued": "2021-06",
+      "expires": null,
+      "image": "files/icons/comptia_it.png",
+      "url": "https://www.credly.com/badges/a11ff535-04d1-49db-9926-409ef3153ce8"
+    },
+    {
+      "name": "AWS Knowledge: AI-Driven Development Lifecycle Foundations",
+      "issuer": "AWS",
+      "group": "Generative & Agentic AI",
+      "tags": [
+        "ai"
+      ],
+      "url": "https://www.credly.com/badges/ba08e963-a1a5-48b7-9931-27185af1cf80/public_url",
+      "issued": "2026-07",
+      "image": "files/icons/AWS-AIDLC.png"
+    },
+    {
+      "name": "Atlassian Credentialed in Rovo Fundamentals",
+      "issuer": "Atlassian",
+      "group": "Generative & Agentic AI",
+      "tags": [
+        "ai"
+      ],
+      "issued": "2026-06",
+      "expires": "2027-06",
+      "image": "files/icons/atlassian-rovo.png",
+      "url": "https://cp.certmetrics.com/atlassian/en/public/badge/c?id=5df366e778099d0e55c4da2f&ccat=69&date=2026-6-29"
+    },
+    {
+      "name": "Hugging Face Agents Course",
+      "issuer": "Hugging Face",
+      "group": "Generative & Agentic AI",
+      "issued": "2025-07",
+      "image": "files/icons/hf-agents-course.jpg",
+      "url": "files/certs/hf_agents-course.png",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Hugging Face MCP Fundamentals",
+      "issuer": "Hugging Face",
+      "group": "Generative & Agentic AI",
+      "issued": "2025-07",
+      "image": "files/icons/hf-mcp-course-unit1.jpg",
+      "url": "files/certs/hf_mcp-course-unit1.png",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Hugging Face LLM Fundamentals",
+      "issuer": "Hugging Face",
+      "group": "Generative & Agentic AI",
+      "issued": "2025-06",
+      "image": "files/certs/hf_llm-course-unit1.webp",
+      "url": "files/certs/hf_llm-course-unit1.webp",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "AWS Educate: Introduction to Generative AI",
+      "issuer": "AWS",
+      "group": "Generative & Agentic AI",
+      "issued": "2025-05",
+      "image": "files/icons/AWS-Educate-GenAI.png",
+      "url": "https://www.credly.com/badges/f524b0ee-d10e-4860-8891-1b624a9e96d5/public_url",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Generative AI Overview for Project Managers",
+      "issuer": "Project Management Institute",
+      "group": "Generative & Agentic AI",
+      "issued": "2024-05",
+      "image": "files/icons/PMI-GenAI-Overview.png",
+      "url": "https://www.credly.com/badges/c7f3808a-facc-43e7-899b-0072aef39f76/public_url",
+      "tags": [
+        "ai"
+      ]
+    }
+  ],
+  "groupOrder": [
+    "Enterprise Architecture",
+    "Generative & Agentic AI"
+  ],
+  "collapsedGroups": []
+}

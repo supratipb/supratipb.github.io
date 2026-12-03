@@ -1,0 +1,18 @@
+{
+  "_about": "Community roles. 'since' is YYYY or YYYY-MM. Set 'active': false for past roles (add 'until').",
+  "items": [
+    { "title": "AWS Community Builder", "organization": "AWS", "since": "2020-06", "active": true,
+      "logo": "files/comm_icons/acb.png",
+      "description": "The AWS Community Builders program offers technical resources, mentorship, and networking opportunities to AWS enthusiasts and emerging thought leaders who are passionate about sharing knowledge and connecting with the technical community.",
+      "links": [
+        { "label": "Credential", "url": "https://builder.aws.com/community/@supratip86?tab=badges", "primary": true },
+        { "label": "Activity", "url": "https://dev.to/supratipb" }
+      ] },
+    { "title": "DevOps Institute Ambassador", "organization": "DevOps Institute", "since": "2021-07", "active": true,
+      "logo": "files/comm_icons/devops-ins.jpg",
+      "description": "The DevOps Institute Ambassadors are a select group of volunteers and pioneers from across the globe, handpicked based on their demonstrated abilities and experience. They take a leading role in empowering DevOps Institute community members with the SKIL framework to advance the Humans of DevOps with Skills, Knowledge, Ideas & Learning. As a DevOps Institute Ambassador, I serve as the regional face of DevOps Institute's global community comprising thousands of members.",
+      "links": [
+        { "label": "Credential", "url": "https://www.devopsinstitute.com/ambassador_bio/supratip-banerjee/", "primary": true }
+      ] }
+  ]
+}

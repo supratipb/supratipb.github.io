@@ -1,0 +1,12 @@
+{
+  "_about": "Main menu. 'href' is the page file. 'requires' (optional) hides the item while that config file has no items (e.g. projects).",
+  "items": [
+    { "id": "home",           "label": "About",          "href": "index.html" },
+    { "id": "projects",       "label": "Projects",       "href": "projects.html",    "requires": "projects" },
+    { "id": "certifications", "label": "Certifications", "href": "cert.html" },
+    { "id": "community",      "label": "Community",      "href": "comm.html" },
+    { "id": "publications",   "label": "Publications",   "href": "publication.html" },
+    { "id": "speaking",       "label": "Speaker",        "href": "speaker.html" },
+    { "id": "blog",           "label": "Blog",           "href": "blog.html" }
+  ]
+}

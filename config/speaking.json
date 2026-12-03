@@ -1,0 +1,29 @@
+{
+  "_about": "Talks & sessions. Order does not matter: the site sorts by 'date' (YYYY-MM), newest first. 'tags': [\"ai\"] also lists the talk in the homepage AI section.",
+  "items": [
+    { "title": "The Role of AI in Code Generation", "venue": "DevOps Institute – SKILup Day", "date": "2024-07", "type": "Webinar",
+      "image": "files/speaker_icons/DevOpsIns-AI.jpg", "tags": ["ai"],
+      "description": "Examine how AI-driven code generation is revolutionizing DevOps practices, reducing the time required for coding, and enabling faster iterations and deployments.",
+      "url": "https://www.techstrongevents.com/skilup-day-modernizing-devops-and-itil/home?ref=speakers-linkedin&utm_source=hs&utm_medium=referral&utm_campaign=speaker-linkedin&utm_id=speaker-linkedin" },
+    { "title": "Introduction to Observability", "venue": "DevOps Institute – SKILup Day", "date": "2023-06", "type": "Webinar",
+      "image": "files/speaker_icons/SKILup-Day-June-23.png",
+      "description": "Observability is a concept that has gained significant importance in the field of software engineering and operations.",
+      "url": "https://www.skilupdays.io/en/hall#vf-webinar-detail" },
+    { "title": "DevOps Best Practices for Distributed Applications", "venue": "DevOps Institute – SKILup Hour", "date": "2023-04", "type": "Webinar",
+      "image": "files/speaker_icons/SKILup_hour.jpeg",
+      "description": "How to rearchitect monolithic applications for distributed computing and CI/CD to reach higher software delivery and operations performance.",
+      "url": "https://skilupit.thinkific.com/courses/technical-aspects-ci-cd-2023" },
+    { "title": "AWS DevOps Services", "venue": "DevOps Institute – AWS Webinar", "date": "2022-05", "type": "Session",
+      "image": "files/speaker_icons/devops-ins.png",
+      "description": "Conducted sessions on DevOps concepts and AWS DevOps services as part of DevOps Institute and Amazon Web Services (AWS) Community Building.",
+      "url": "https://www.youtube.com/watch?v=ZClIGFcrFM4&ab_channel=NexGenOps" },
+    { "title": "Chaos Engineering and AWS FIS", "venue": "Whizlabs", "date": "2021-09", "type": "Webinar",
+      "image": "files/speaker_icons/whizlabs.jfif",
+      "description": "Speaker for Whizlabs 100 Days of Cloud initiative — talked about Chaos Engineering and Amazon Web Services Fault Injection Simulator.",
+      "url": "https://www.youtube.com/watch?v=7-Hy2Q4-aCg&ab_channel=Whizlabs" },
+    { "title": "Cloud Basics and AWS", "venue": "AWS Community Builder", "date": "2020-08", "type": "Session",
+      "image": "files/speaker_icons/aws.jpg",
+      "description": "As part of AWS Community Builder knowledge sharing, hosted a session on cloud core concepts and AWS major services.",
+      "url": "https://youtu.be/UfhLJy3yl4U" }
+  ]
+}

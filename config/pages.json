@@ -1,0 +1,25 @@
+{
+  "_about": "Per-page headings and the order of homepage sections. Available home sections: profile, expertise, experience, projects, ai, certifications, publications, speaking, blog, community, accolades, contact.",
+  "home": {
+    "sections": ["profile", "expertise", "experience", "projects", "ai", "certifications", "publications", "speaking", "community", "blog", "accolades", "contact"]
+  },
+  "projects": {
+    "eyebrow": "Selected Work", "title": "Projects", "subtitle": "Architecture and technology initiatives",
+    "description": "Selected projects and initiatives by Supratip Banerjee."
+  },
+  "certifications": {
+    "eyebrow": "Professional Credentials", "title": "Certifications", "subtitle": "Verified credentials across cloud, architecture & engineering"
+  },
+  "community": {
+    "eyebrow": "Open Source & Community", "title": "Community", "subtitle": "Contributing to the global tech community through mentorship, knowledge sharing & advocacy"
+  },
+  "publications": {
+    "eyebrow": "Thought Leadership", "title": "Publications", "subtitle": "Featured responses & articles in leading DevOps & engineering publications"
+  },
+  "speaking": {
+    "eyebrow": "Webinars & Sessions", "title": "Speaker", "subtitle": "Talks on Cloud, DevOps, Observability, AI & modern engineering practices"
+  },
+  "blog": {
+    "eyebrow": "Writing & Thought Leadership", "title": "Blog", "subtitle": "Articles on Cloud, DevOps, Architecture & Software Development"
+  }
+}

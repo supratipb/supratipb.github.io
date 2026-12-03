@@ -1,0 +1,33 @@
+{
+  "_about": "Grouped by publisher. Add an article to a publisher's 'articles' list, or add a new publisher object. 'date' (YYYY-MM) is optional.",
+  "items": [
+    { "name": "DEVOPS digest", "logo": "files/pub_icons/devops-digest.jpg",
+      "description": "DEVOPSdigest is an online publication and blog covering DevOps and related technologies. Selected responses featured in published articles.",
+      "articles": [
+        { "title": "DevSecOps Trend", "url": "https://www.devopsdigest.com/12-devsecops-trends-to-watch-right-now-part-2" },
+        { "title": "Observability Predictions", "url": "https://www.devopsdigest.com/11-predictions-for-the-future-of-observability" },
+        { "title": "Container Orchestration Challenges", "url": "https://www.devopsdigest.com/switching-to-a-container-based-application-architecture-not-so-fast" },
+        { "title": "SRE Top Technical Skills", "url": "https://www.devopsdigest.com/the-top-technical-skills-you-need-to-be-an-sre-in-2022" }
+      ] },
+    { "name": "DevOps.com", "logo": "files/pub_icons/devops-com.png",
+      "description": "DevOps.com has the largest collection of original content related to DevOps on the web. Selected responses featured in published articles.",
+      "articles": [
+        { "title": "Security in DevOps Transformation", "url": "https://devops.com/12-ways-to-bake-security-into-a-devops-transformation/" },
+        { "title": "Benefit of Observability for SRE", "url": "https://devops.com/the-key-benefits-of-observability-for-sres/" },
+        { "title": "Container Orchestration Security", "url": "https://devops.com/4-container-orchestration-security-concerns" }
+      ] },
+    { "name": "TechBeacon", "logo": "files/pub_icons/techbeacon-1.png",
+      "description": "TechBeacon is an information hub for DevOps, IT and security professionals seeking guidance to real business challenges. Selected responses featured in published articles.",
+      "articles": [
+        { "title": "Improve IT Observability", "url": "https://techbeacon.com/app-dev-testing/how-improve-your-it-observability-systems" },
+        { "title": "Container Orchestration Challenges", "url": "https://techbeacon.com/enterprise-it/3-container-orchestration-challenges-tackle-head" }
+      ] },
+    { "name": "The Enterprisers Project", "logo": "files/pub_icons/enterprise-project-logo.jpg",
+      "description": "The Enterprisers Project is an online publication and community helping CIOs and IT leaders solve problems. Selected responses featured in published articles.",
+      "articles": [
+        { "title": "Monitoring vs. Observability", "url": "https://enterprisersproject.com/article/2021/9/devops-monitoring-vs-observability" },
+        { "title": "Container Strategy", "url": "https://enterprisersproject.com/article/2021/11/container-success-3-key-skills" },
+        { "title": "Why SRE Role Is In Demand", "url": "https://enterprisersproject.com/article/2022/2/8-reasons-site-reliability-engineer-one-most-demand-jobs-2022" }
+      ] }
+  ]
+}
