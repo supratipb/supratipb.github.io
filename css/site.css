@@ -540,3 +540,5 @@ button { font: inherit; cursor: pointer; }
   .intro-details .detail-row dd .muted { font-size: .8rem; }
 }
 .detail-entry + .detail-entry { margin-top: 8px; }
+.detail-entry { position: relative; padding-left: 14px; }
+.detail-entry::before { content: ""; position: absolute; left: 0; top: .6em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
