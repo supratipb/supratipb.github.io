@@ -16,7 +16,7 @@ function platformCard(p) {
   );
 }
 
-function postCard(p) {
+export function postCard(p) {
   const [source, topic] = String(p.category || '').split(' · ');
   return h(
     'article',
@@ -27,11 +27,11 @@ function postCard(p) {
     p.summary ? h('p', { class: 'post-summary', text: p.summary }) : null,
     topic ? h('p', { class: 'post-foot' }, h('span', { class: 'post-tag', text: topic })) : null
     ),
-    p.image ? link(img(p.image, '', { class: 'post-img' }), p.url, { class: 'post-thumb', 'aria-hidden': 'true', tabindex: '-1' }) : null
+    p.image ? link(img(p.image, '', { class: 'post-img' }), p.url, { class: `post-thumb${p.fit === 'contain' ? ' post-thumb-contain' : ''}`, 'aria-hidden': 'true', tabindex: '-1' }) : null
   );
 }
 
-const postList = (items) => h('div', { class: 'post-list' }, items.map(postCard));
+export const postList = (items) => h('div', { class: 'post-list' }, items.map(postCard));
 
 export function blogBoard({ blog }) {
   const posts = sortedPosts(blog);

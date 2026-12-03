@@ -2,6 +2,7 @@ import { h, link } from '../core/dom.js';
 import { icon } from '../core/icons.js';
 import { format } from '../core/dates.js';
 import { section, logoBox, empty } from './common.js';
+import { postList } from './blog.js';
 
 function pubCard(p) {
   return h(
@@ -20,10 +21,12 @@ function pubCard(p) {
 
 export const countArticles = (items) => items.reduce((n, p) => n + (p.articles?.length || 0), 0);
 
+/** Flat, Medium-style list of every article across all publishers. */
 export function publicationsGrid({ publications }) {
   const items = publications.items || [];
   if (!items.length) return h('div', { class: 'container' }, empty('No publications yet.'));
-  return h('div', { class: 'container' }, h('div', { class: 'card-grid two' }, items.map(pubCard)));
+  const rows = items.flatMap((p) => (p.articles || []).filter((a) => a && a.title && a.url).map((a) => ({ title: a.title, url: a.url, date: a.date, summary: a.summary, category: [p.name, a.topic].filter(Boolean).join(' · '), image: p.logo, fit: 'contain' })));
+  return h('div', { class: 'container' }, h('h2', { class: 'group-title', text: 'Articles featuring my insights' }), postList(rows));
 }
 
 export function publicationsSection({ publications, site }) {

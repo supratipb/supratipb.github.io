@@ -380,3 +380,6 @@ button { font: inherit; cursor: pointer; }
 .cert-tile .cert-link { margin-top: auto; padding-top: 2px; }
 .ai-tile .cert-art { color: var(--accent); }
 @media (max-width: 900px) { .ai-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); gap: 12px; } }
+
+.post-thumb-contain { background: #fff; border: 1px solid var(--line); }
+.post-thumb-contain .post-img { object-fit: contain; padding: 14px; }
