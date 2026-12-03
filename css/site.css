@@ -558,3 +558,6 @@ button { font: inherit; cursor: pointer; }
 .skill-card:hover { transform: none; box-shadow: none; }
 .skill-card .chip-more { cursor: pointer; font: inherit; font-size: .8rem; font-weight: 650; background: transparent; color: var(--accent); border: 1px dashed var(--accent); }
 .skill-card .chip-list > li:has(.chip-more) { background: none; border: 0; padding: 0; }
+.skill-card[hidden] { display: none; }
+.skill-grid + .center { margin-top: 14px; }
+.skill-grid > .skill-card:nth-last-child(1 of :not([hidden])) { border-bottom: 0; }

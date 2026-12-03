@@ -1,6 +1,6 @@
 import { h } from '../core/dom.js';
 import { icon } from '../core/icons.js';
-import { section } from './common.js';
+import { section, expandable } from './common.js';
 
 const asItem = (s) => (typeof s === 'string' ? { label: s } : s);
 
@@ -56,5 +56,6 @@ export function skillsSection({ skills }) {
       );
     })
   );
-  return section({ id: 'expertise', eyebrow: 'Expertise', title: 'Architecture & technology capabilities', tone: 'tinted' }, grid);
+  const toggle = expandable([...grid.children], 5, 'capabilities'); // first 5 groups visible, the rest on demand
+  return section({ id: 'expertise', eyebrow: 'Expertise', title: 'Architecture & technology capabilities', tone: 'tinted' }, grid, toggle ? h('div', { class: 'center' }, toggle) : null);
 }
